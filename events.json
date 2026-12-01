@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-24T23:39:42.884Z",
+  "updated": "2026-12-01T11:24:56.709Z",
   "source": "https://www.ufc.com/events",
   "events": [
     {
@@ -65,8 +65,8 @@
     {
       "name": "UFC Fight Night",
       "main": "Pyfer vs Nickal",
-      "start": "2027-02-13T22:00:00.000Z",
-      "prelims": "2027-02-13T20:00:00.000Z",
+      "start": "2027-02-14T01:00:00.000Z",
+      "prelims": "2027-02-13T22:00:00.000Z",
       "venue": "Rocket Arena",
       "city": "Cleveland",
       "country": "United States",
