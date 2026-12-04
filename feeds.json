@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T16:17:14.031Z",
+  "generatedAt": "2026-12-04T23:25:01.772Z",
   "sources": [
     {
       "id": "bloodyelbow",
@@ -42,7 +42,8 @@
           "date": "2026-12-04T06:28:12.000Z",
           "image": "https://cdn1.bloodyelbow.com/uploads/1/2026/12/Power-Slap-28-scaled.jpg"
         }
-      ]
+      ],
+      "stale": true
     },
     {
       "id": "mmafighting",
@@ -50,40 +51,40 @@
       "site": "https://www.mmafighting.com/",
       "items": [
         {
-          "title": "Israel Adesanya ‘a lot happier’ in his new training camp ahead of UFC Saudi Arabia: ‘I know it’s working’",
-          "link": "https://www.mmafighting.com/ufc/524281/israel-adesanya-a-lot-happier-in-his-new-training-camp-ahead-of-ufc-saudi-arabia-i-know-its-working",
-          "date": "2026-12-04T16:00:00.000Z",
-          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/gettyimages-2268706272.jpg?quality=90&strip=all&crop=0,0,100,100"
+          "title": "UFC Saudi Arabia Preview Show: Can Israel Adesanya stop the slide against a short-notice Roman Kopylov?",
+          "link": "https://www.mmafighting.com/ufc/524579/ufc-saudi-arabia-preview-show-can-israel-adesanya-stop-the-slide-against-a-short-notice-roman-kopylov",
+          "date": "2026-12-04T23:00:00.000Z",
+          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/UFC-SAUDI-ARABIA-CLEAN.jpg?quality=90&strip=all&crop=0,0,100,100"
         },
         {
-          "title": "‘It was so loud’: Watch UFC BJJ match end with leg-snapping submission",
-          "link": "https://www.mmafighting.com/ufc/524519/it-was-so-loud-watch-ufc-bjj-match-end-with-leg-snapping-submission",
-          "date": "2026-12-04T15:30:00.000Z",
-          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/bjjsnap.jpg?quality=90&strip=all&crop=0,0,100,100"
+          "title": "Marco Tulio reflects on how ‘TikTok generation’ has changed the UFC",
+          "link": "https://www.mmafighting.com/ufc/524129/marco-tulio-reflects-on-how-tiktok-generation-has-changed-the-ufc",
+          "date": "2026-12-04T21:00:00.000Z",
+          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/gettyimages-2209965394.jpg?quality=90&strip=all&crop=0,0,100,100"
         },
         {
-          "title": "Jake Paul vs. Cedric Doumbe pay-per-view details announced",
-          "link": "https://www.mmafighting.com/boxing/524458/jake-paul-vs-cedric-doumbe-pay-per-view-details-announced",
-          "date": "2026-12-04T14:00:00.000Z",
-          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/MVP_20261112_MB7_2516.jpg?quality=90&strip=all&crop=0,0,100,100"
+          "title": "UFC Saudi Arabia predictions",
+          "link": "https://www.mmafighting.com/ufc/524473/ufc-saudi-arabia-predictions",
+          "date": "2026-12-04T20:00:00.000Z",
+          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/11/gettyimages-2268853507.jpg?quality=90&strip=all&crop=0,0,100,100"
         },
         {
-          "title": "UFC Saudi Arabia weigh-in results: Roman Kopylov makes weight for last-minute fight with Israel Adesanya",
-          "link": "https://www.mmafighting.com/ufc/524467/ufc-saudi-arabia-weigh-in-results-roman-kopylov-makes-weight-for-last-minute-fight-with-israel-adesanya",
-          "date": "2026-12-04T13:30:00.000Z",
-          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/gettyimages-2308231067.jpg?quality=90&strip=all&crop=0,0,100,100"
+          "title": "Jafel Filho says family tragedy led to ATT move: ‘Leaving Brazil helped me move forward’",
+          "link": "https://www.mmafighting.com/ufc/523160/jafel-filho-says-family-tragedy-led-to-att-move-leaving-brazil-helped-me-move-forward",
+          "date": "2026-12-04T19:00:00.000Z",
+          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/11/gettyimages-2089685075.jpg?quality=90&strip=all&crop=0,0,100,100"
         },
         {
-          "title": "Morning Report: Khabib Nurmagomedov say he wasn’t even in his prime when he retired from MMA",
-          "link": "https://www.mmafighting.com/ufc/524367/morning-report-khabib-nurmagomedov-say-he-wasnt-even-in-his-prime-when-he-was-ufc-retired-from-mma",
-          "date": "2026-12-04T13:00:00.000Z",
-          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/gettyimages-1282037340.jpg?quality=90&strip=all&crop=0,0,100,100"
+          "title": "Sean Sharaf weighs possibly retiring after massive upset win over Gable Steveson",
+          "link": "https://www.mmafighting.com/ufc/524421/sean-sharaf-weighs-possibly-retiring-after-massive-upset-win-over-gable-steveson",
+          "date": "2026-12-04T18:00:00.000Z",
+          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/09/gettyimages-2296153081.jpg?quality=90&strip=all&crop=0,0,100,100"
         },
         {
-          "title": "Cris Cyborg wrestles Julianna Peña at RAF 18",
-          "link": "https://www.mmafighting.com/raf-wrestling/524429/cris-cyborg-wrestles-julianna-pena-at-raf-18",
-          "date": "2026-12-04T01:00:00.000Z",
-          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/gettyimages-2291640708.jpg?quality=90&strip=all&crop=0,0,100,100"
+          "title": "Jiri Prochazka shoots down Jan Blachowicz fight talk ahead of potential division change, Blachowicz responds",
+          "link": "https://www.mmafighting.com/ufc/524531/jiri-prochazka-shoots-down-jan-blachowicz-fight-talk-ahead-of-potential-division-change-blachowicz-responds",
+          "date": "2026-12-04T17:00:00.000Z",
+          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/gettyimages-2306254369.jpg?quality=90&strip=all&crop=0,0,100,100"
         }
       ]
     },
@@ -95,8 +96,20 @@
         {
           "title": "UFC Saudi Arabia weigh-in results: Israel Adesanya sets return",
           "link": "https://www.sherdog.com/news/news/UFC-Saudi-Arabia-weighin-results-Israel-Adesanya-sets-return-203859",
-          "date": "2026-12-04T12:37:03.000Z",
+          "date": "2026-12-04T23:37:03.000Z",
           "image": "https://www1-cdn.sherdog.com/_images/headers/20261204123704_Screenshot_20261204_at_7_33_07AM.PNG"
+        },
+        {
+          "title": "Aaron Chalmers eyes BKB title after bare-knuckle boxing revitalizes career",
+          "link": "https://www.sherdog.com/news/news/Aaron-Chalmers-eyes-BKB-title-after-bareknuckle-boxing-revitalizes-career-203860",
+          "date": "2026-12-04T18:54:11.000Z",
+          "image": "https://www1-cdn.sherdog.com/_images/headers/20261204065650_Untitled1.JPG"
+        },
+        {
+          "title": "Ty Flores eyes heavyweight gold as he embarks on Oktagon journey",
+          "link": "https://www.sherdog.com/news/news/Ty-Flores-eyes-heavyweight-gold-as-he-embarks-on-Oktagon-journey-203861",
+          "date": "2026-12-04T17:56:29.000Z",
+          "image": "https://www1-cdn.sherdog.com/_images/headers/20261204075630_22.JPEG"
         },
         {
           "title": "UFC Saudi Arabia odds reveal one massive favorite on the main card",
@@ -115,18 +128,6 @@
           "link": "https://www.sherdog.com/news/news/Johnny-Walker-slams-Josh-Hokit-over-light-heavyweight-talk-203855",
           "date": "2026-12-04T04:00:00.000Z",
           "image": "https://www1-cdn.sherdog.com/_images/headers/20261204040000_walker_calls_out_hokit.JPG"
-        },
-        {
-          "title": "UFC keeps Dec. 5 Riyadh event despite escalating regional tensions",
-          "link": "https://www.sherdog.com/news/news/UFC-keeps-Dec-5-Riyadh-event-despite-escalating-regional-tensions-203854",
-          "date": "2026-12-04T03:34:22.000Z",
-          "image": "https://www1-cdn.sherdog.com/_images/headers/20261204033422_UFC_keeps_Dec__5_Riyadh_event_despite_escalating_regional_tensions.JPG"
-        },
-        {
-          "title": "Roman Kopylov's teammate predicts quick KO of Israel Adesanya",
-          "link": "https://www.sherdog.com/news/news/Roman-Kopylovs-teammate-predicts-quick-KO-of-Israel-Adesanya-203853",
-          "date": "2026-12-04T03:14:52.000Z",
-          "image": "https://www1-cdn.sherdog.com/_images/headers/20261204031453_izzy_kopylov_teammate_predicts.JPG"
         }
       ]
     }
