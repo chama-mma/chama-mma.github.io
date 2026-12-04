@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T11:52:13.258Z",
+  "generatedAt": "2026-12-04T07:28:32.155Z",
   "sources": [
     {
       "id": "bloodyelbow",
@@ -42,7 +42,8 @@
           "date": "2026-12-02T23:00:00.000Z",
           "image": "https://cdn1.bloodyelbow.com/uploads/1/2026/04/GettyImages-2265360530-scaled.jpg"
         }
-      ]
+      ],
+      "stale": true
     },
     {
       "id": "mmafighting",
@@ -50,40 +51,40 @@
       "site": "https://www.mmafighting.com/",
       "items": [
         {
-          "title": "Jake Paul asks President Donald Trump not to sign ‘very scary’ Muhammad Ali Revival Act into law",
-          "link": "https://www.mmafighting.com/boxing/524274/jake-paul-asks-president-donald-trump-not-to-sign-very-scary-muhammad-ali-revival-act-into-law",
-          "date": "2026-12-02T23:00:00.000Z",
-          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/gettyimages-2265474245.jpg?quality=90&strip=all&crop=0,0,100,100"
+          "title": "Cris Cyborg wrestles Julianna Peña at RAF 18",
+          "link": "https://www.mmafighting.com/raf-wrestling/524429/cris-cyborg-wrestles-julianna-pena-at-raf-18",
+          "date": "2026-12-04T01:00:00.000Z",
+          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/gettyimages-2291640708.jpg?quality=90&strip=all&crop=0,0,100,100"
         },
         {
-          "title": "Renato Moicano not fighting again in the UFC if it’s not an easy fight ‘like Dan Hooker’",
-          "link": "https://www.mmafighting.com/ufc/524259/renato-moicano-not-fighting-again-in-the-ufc-if-its-not-an-easy-fight-like-dan-hooker",
-          "date": "2026-12-02T21:00:00.000Z",
-          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/04/gettyimages-2269863379.jpg?quality=90&strip=all&crop=0,0,100,100"
+          "title": "Roman Kopylov reveals how he stepped in on short notice at UFC Saudi Arabia",
+          "link": "https://www.mmafighting.com/ufc/524412/roman-kopylov-reveals-how-he-stepped-in-on-short-notice-at-ufc-saudi-arabia",
+          "date": "2026-12-04T00:00:00.000Z",
+          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/gettyimages-2298454884.jpg?quality=90&strip=all&crop=0,0,100,100"
         },
         {
-          "title": "Mairon Santos out to prove Dana White wrong at UFC Saudi Arabia",
-          "link": "https://www.mmafighting.com/ufc/523992/mairon-santos-out-to-prove-dana-white-wrong-at-ufc-saudi-arabia",
-          "date": "2026-12-02T19:00:00.000Z",
-          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/11/gettyimages-2250416934.jpg?quality=90&strip=all&crop=0,0,100,100"
+          "title": "WWE rematch in BKFC? Gzim Selmani all-in on fight with former colleague Bobby Lashley",
+          "link": "https://www.mmafighting.com/bkfc/523346/wwe-rematch-in-bkfc-gzim-selmani-all-in-on-fight-with-former-colleague-bobby-lashley",
+          "date": "2026-12-03T22:00:00.000Z",
+          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/11/gettyimages-1831286044.jpg?quality=90&strip=all&crop=0,0,100,100"
         },
         {
-          "title": "‘Brutal reminder’: Pros react to tragic death of Sho Sekihara",
-          "link": "https://www.mmafighting.com/rizin/524220/brutal-reminder-pros-react-to-tragic-death-of-sho-sekihara",
-          "date": "2026-12-02T17:00:00.000Z",
-          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/R1_A2516.jpg?quality=90&strip=all&crop=0,0,100,100"
+          "title": "UFC commentator Joe Rogan swears off political talk on podcast after ‘President Rogan’ suggestion",
+          "link": "https://www.mmafighting.com/ufc/524391/ufc-commentator-joe-rogan-swears-off-political-talk-on-podcast-after-president-rogan-suggestion",
+          "date": "2026-12-03T20:00:00.000Z",
+          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/gettyimages-2271357254.jpg?quality=90&strip=all&crop=0,0,100,100"
         },
         {
-          "title": "Israel Adesanya reveals he left City Kickboxing because coach told him to retire",
-          "link": "https://www.mmafighting.com/ufc/524213/israel-adesanya-reveals-he-left-city-kickboxing-because-coach-told-him-to-retire",
-          "date": "2026-12-02T15:06:59.000Z",
-          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/gettyimages-1276895642.jpg?quality=90&strip=all&crop=0,0,100,100"
+          "title": "Navajo Stirling won’t leave gym to chase potential UFC title fight with teammate Carlos Ulberg",
+          "link": "https://www.mmafighting.com/ufc/524257/navajo-stirling-wont-leave-gym-to-chase-potential-ufc-title-fight-with-teammate-carlos-ulberg",
+          "date": "2026-12-03T18:00:00.000Z",
+          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/gettyimages-2306072955.jpg?quality=90&strip=all&crop=0,0,100,100"
         },
         {
-          "title": "Yaroslav Amosov ‘surprised’ by Ian Machado Garry booking, but not buying UFC punishing recent title challenger",
-          "link": "https://www.mmafighting.com/ufc/524124/yaroslav-amosov-surprised-by-ian-machado-garry-booking-but-not-buying-ufc-punishing-recent-title-challenger",
-          "date": "2026-12-02T14:00:00.000Z",
-          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/gettyimages-2275370750.jpg?quality=90&strip=all&crop=0,0,100,100"
+          "title": "Israel Adesanya reacts to last-second opponent switch for UFC Saudi Arabia",
+          "link": "https://www.mmafighting.com/ufc/524378/israel-adesanya-reacts-to-last-second-opponent-switch-for-ufc-saudi-arabia",
+          "date": "2026-12-03T16:08:59.000Z",
+          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/09/gettyimages-2268894240.jpg?quality=90&strip=all&crop=0,0,100,100"
         }
       ]
     },
@@ -93,40 +94,40 @@
       "site": "https://www.sherdog.com/",
       "items": [
         {
-          "title": "Sean Sharaf faces retirement dilemma after Gable Steveson upset",
-          "link": "https://www.sherdog.com/news/news/Sean-Sharaf-faces-retirement-dilemma-after-Gable-Steveson-upset-203841",
-          "date": "2026-12-03T05:14:43.000Z",
-          "image": "https://www1-cdn.sherdog.com/_images/headers/20261203051443_sharaf_retire.JPG"
+          "title": "UFC Saudi Arabia odds reveal one massive favorite on the main card",
+          "link": "https://www.sherdog.com/news/news/UFC-Saudi-Arabia-odds-reveal-one-massive-favorite-on-the-main-card-203857",
+          "date": "2026-12-04T05:28:10.000Z",
+          "image": "https://www1-cdn.sherdog.com/_images/headers/20261204052811_ufc_saudi_2026_odds.JPG"
         },
         {
-          "title": "Luke Riley calls Gabriel Santos his ‘toughest test’ yet in the UFC",
-          "link": "https://www.sherdog.com/news/news/Luke-Riley-calls-Gabriel-Santos-his-toughest-test-yet-in-the-UFC-203840",
-          "date": "2026-12-03T04:54:49.000Z",
-          "image": "https://www1-cdn.sherdog.com/_images/headers/20261203045449_luke_riley_previews_santos_bout.JPG"
+          "title": "Khabib Nurmagomedov says winning a Dagestan wrestling title tops Olympic gold",
+          "link": "https://www.sherdog.com/news/news/Khabib-Nurmagomedov-says-winning-a-Dagestan-wrestling-title-tops-Olympic-gold-203856",
+          "date": "2026-12-04T04:44:18.000Z",
+          "image": "https://www1-cdn.sherdog.com/_images/headers/20261204044419_khabib_dagestan_wrestling.JPG"
         },
         {
-          "title": "Sean Brady reveals what Yaroslav Amosov must do to beat Ian Garry",
-          "link": "https://www.sherdog.com/news/news/Sean-Brady-reveals-what-Yaroslav-Amosov-must-do-to-beat-Ian-Garry-203839",
-          "date": "2026-12-03T04:17:54.000Z",
-          "image": "https://www1-cdn.sherdog.com/_images/headers/20261203041754_brady_on_amosov_v_garry.JPG"
+          "title": "Johnny Walker slams Josh Hokit over light heavyweight talk",
+          "link": "https://www.sherdog.com/news/news/Johnny-Walker-slams-Josh-Hokit-over-light-heavyweight-talk-203855",
+          "date": "2026-12-04T04:00:00.000Z",
+          "image": "https://www1-cdn.sherdog.com/_images/headers/20261204040000_walker_calls_out_hokit.JPG"
         },
         {
-          "title": "Yair Rodriguez insists Diego Lopes fight is only a matter of time",
-          "link": "https://www.sherdog.com/news/news/Yair-Rodriguez-insists-Diego-Lopes-fight-is-only-a-matter-of-time-203838",
-          "date": "2026-12-03T04:05:45.000Z",
-          "image": "https://www1-cdn.sherdog.com/_images/headers/20261203040545_yair_lopes_WILL_happen.JPG"
+          "title": "UFC keeps Dec. 5 Riyadh event despite escalating regional tensions",
+          "link": "https://www.sherdog.com/news/news/UFC-keeps-Dec-5-Riyadh-event-despite-escalating-regional-tensions-203854",
+          "date": "2026-12-04T03:34:22.000Z",
+          "image": "https://www1-cdn.sherdog.com/_images/headers/20261204033422_UFC_keeps_Dec__5_Riyadh_event_despite_escalating_regional_tensions.JPG"
         },
         {
-          "title": "Islam Dulatov reveals how Abus Magomedov shaped his career",
-          "link": "https://www.sherdog.com/news/news/Islam-Dulatov-reveals-how-Abus-Magomedov-shaped-his-career-203837",
-          "date": "2026-12-03T03:54:31.000Z",
-          "image": "https://www1-cdn.sherdog.com/_images/headers/20261203035431_dulatov_abus.JPG"
+          "title": "Roman Kopylov's teammate predicts quick KO of Israel Adesanya",
+          "link": "https://www.sherdog.com/news/news/Roman-Kopylovs-teammate-predicts-quick-KO-of-Israel-Adesanya-203853",
+          "date": "2026-12-04T03:14:52.000Z",
+          "image": "https://www1-cdn.sherdog.com/_images/headers/20261204031453_izzy_kopylov_teammate_predicts.JPG"
         },
         {
-          "title": "Din Thomas is back cornering UFC fighters after saying he'd step away",
-          "link": "https://www.sherdog.com/news/news/Din-Thomas-is-back-cornering-UFC-fighters-after-saying-hed-step-away-203836",
-          "date": "2026-12-03T03:36:41.000Z",
-          "image": "https://www1-cdn.sherdog.com/_images/headers/20261203033641_din_return_to_ufc_corner.JPG"
+          "title": "Jiri Prochazka reveals what went wrong in KO loss to Navajo Stirling at UFC Qatar",
+          "link": "https://www.sherdog.com/news/news/Jiri-Prochazka-reveals-what-went-wrong-in-KO-loss-to-Navajo-Stirling-at-UFC-Qatar-203852",
+          "date": "2026-12-04T02:50:47.000Z",
+          "image": "https://www1-cdn.sherdog.com/_images/headers/20261204025047_bjp_monster_stirling.JPG"
         }
       ]
     }
