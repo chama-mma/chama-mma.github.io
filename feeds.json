@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T04:35:10.012Z",
+  "generatedAt": "2026-12-05T13:57:23.207Z",
   "sources": [
     {
       "id": "bloodyelbow",
@@ -42,13 +42,26 @@
           "date": "2026-12-04T23:27:38.000Z",
           "image": "https://cdn1.bloodyelbow.com/uploads/1/2026/06/Sean-Strickland-Dana-White.png"
         }
-      ]
+      ],
+      "stale": true
     },
     {
       "id": "mmafighting",
       "name": "MMA Fighting",
       "site": "https://www.mmafighting.com/",
       "items": [
+        {
+          "title": "Daniel Cormier thinks coach had no right to tell Israel Adesanya to retire: ‘You’ve got to ride with him until the wheels fall off’",
+          "link": "https://www.mmafighting.com/ufc/524507/daniel-cormier-thinks-coach-had-no-right-to-tell-israel-adesanya-to-retire-youve-got-to-ride-with-him-until-the-wheels-fall-off",
+          "date": "2026-12-05T13:00:00.000Z",
+          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/gettyimages-1370246667.jpg?quality=90&strip=all&crop=0,0,100,100"
+        },
+        {
+          "title": "UFC Saudi Arabia Results: Adesanya vs. Kopylov",
+          "link": "https://www.mmafighting.com/ufc/524574/ufc-saudi-arabia-results-adesanya-vs-kopylov",
+          "date": "2026-12-05T05:00:00.000Z",
+          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/gettyimages-2308231067.jpg?quality=90&strip=all&crop=0,0,100,100"
+        },
         {
           "title": "Modestino Rodrigues sharing UFC Saudi Arabia card with one of the men that inspired him to fight MMA",
           "link": "https://www.mmafighting.com/ufc/524163/modestino-rodrigues-sharing-ufc-saudi-arabia-card-with-one-of-the-men-that-inspired-him-to-fight-mma",
@@ -72,18 +85,6 @@
           "link": "https://www.mmafighting.com/ufc/524473/ufc-saudi-arabia-predictions",
           "date": "2026-12-04T20:00:00.000Z",
           "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/11/gettyimages-2268853507.jpg?quality=90&strip=all&crop=0,0,100,100"
-        },
-        {
-          "title": "Jafel Filho says family tragedy led to ATT move: ‘Leaving Brazil helped me move forward’",
-          "link": "https://www.mmafighting.com/ufc/523160/jafel-filho-says-family-tragedy-led-to-att-move-leaving-brazil-helped-me-move-forward",
-          "date": "2026-12-04T19:00:00.000Z",
-          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/11/gettyimages-2089685075.jpg?quality=90&strip=all&crop=0,0,100,100"
-        },
-        {
-          "title": "Sean Sharaf weighs possibly retiring after massive upset win over Gable Steveson",
-          "link": "https://www.mmafighting.com/ufc/524421/sean-sharaf-weighs-possibly-retiring-after-massive-upset-win-over-gable-steveson",
-          "date": "2026-12-04T18:00:00.000Z",
-          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/09/gettyimages-2296153081.jpg?quality=90&strip=all&crop=0,0,100,100"
         }
       ]
     },
