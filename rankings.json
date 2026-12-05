@@ -1,5 +1,5 @@
 {
- "updated": "Dec. 04, 2026",
+ "updated": "Dec. 05, 2026",
  "source": "https://www.ufc.com/rankings",
  "divisions": [
   {
@@ -38,8 +38,8 @@
     "Amir Albazi",
     "Ramazan Temirov",
     "Tim Elliott",
-    "Sumudaerji",
     "Steve Erceg",
+    "Sumudaerji",
     "Charles Johnson",
     "Tagir Ulanbekov"
    ]
@@ -59,8 +59,8 @@
     "Aiemann Zahabi",
     "Raul Rosas Jr.",
     "Marlon Vera",
-    "Deiveson Figueiredo",
     "Marcus McGhee",
+    "Deiveson Figueiredo",
     "Raoni Barcelos",
     "Bryce Mitchell"
    ]
@@ -69,8 +69,8 @@
    "name": "Featherweight",
    "champion": "Alexander Volkanovski",
    "fighters": [
-    "Diego Lopes",
     "Movsar Evloev",
+    "Diego Lopes",
     "Lerone Murphy",
     "Jean Silva",
     "Kevin Vallejos",
@@ -259,8 +259,8 @@
    "champion": "Kayla Harrison",
    "fighters": [
     "Amanda Nunes",
-    "Joselyne Edwards",
     "Julianna Peña",
+    "Joselyne Edwards",
     "Ailin Perez",
     "Luana Santos",
     "Yana Santos",
