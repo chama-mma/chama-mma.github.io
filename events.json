@@ -1,17 +1,7 @@
 {
-  "updated": "2026-12-04T07:28:33.635Z",
+  "updated": "2026-12-07T01:22:56.252Z",
   "source": "https://www.ufc.com/events",
   "events": [
-    {
-      "name": "UFC Fight Night",
-      "main": "Adesanya vs Kopylov",
-      "start": "2026-12-05T18:00:00.000Z",
-      "prelims": "2026-12-05T15:00:00.000Z",
-      "venue": "The Venue",
-      "city": "Riyadh",
-      "country": "Saudi Arabia",
-      "url": "https://www.ufc.com/event/ufc-fight-night-december-05-2026"
-    },
     {
       "name": "UFC 335",
       "main": "Oliveira vs Lopes",
@@ -81,6 +71,16 @@
       "city": "Orlando",
       "country": "United States",
       "url": "https://www.ufc.com/event/ufc-337"
+    },
+    {
+      "name": "UFC Fight Night",
+      "main": "",
+      "start": "2027-02-28T01:00:00.000Z",
+      "prelims": "2027-02-27T22:00:00.000Z",
+      "venue": "Meta APEX",
+      "city": "Las Vegas",
+      "country": "United States",
+      "url": "https://www.ufc.com/event/ufc-fight-night-february-27-2027"
     }
   ]
 }
