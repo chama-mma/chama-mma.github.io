@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T21:30:48.153Z",
+  "generatedAt": "2026-12-09T06:18:35.752Z",
   "sources": [
     {
       "id": "bloodyelbow",
@@ -42,13 +42,20 @@
           "date": "2026-12-08T16:00:00.000Z",
           "image": "https://cdn1.bloodyelbow.com/uploads/1/2026/09/Tyson-Fury-Anthony-Joshua.jpg"
         }
-      ]
+      ],
+      "stale": true
     },
     {
       "id": "mmafighting",
       "name": "MMA Fighting",
       "site": "https://www.mmafighting.com/",
       "items": [
+        {
+          "title": "Khamzat Chimaev reveals extent of injuries before fighting Sean Strickland",
+          "link": "https://www.mmafighting.com/ufc/525099/khamzat-chimaev-reveals-extent-of-injuries-before-fighting-sean-strickland",
+          "date": "2026-12-08T23:00:00.000Z",
+          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/06/gettyimages-2275390569.jpg?quality=90&strip=all&crop=0,0,100,100"
+        },
         {
           "title": "Dana White to skip final Fury vs. Joshua press conference in favor of White House visit",
           "link": "https://www.mmafighting.com/boxing/525071/dana-white-to-reportedly-skip-final-fury-vs-joshua-press-conference-in-favor-of-white-house-visit",
@@ -78,12 +85,6 @@
           "link": "https://www.mmafighting.com/ufc/525078/dana-white-reveals-he-called-barack-obama-to-apologize-for-josh-hokits-comments-at-ufc-white-house",
           "date": "2026-12-08T17:00:00.000Z",
           "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2025/09/gettyimages-2194402199.jpg?quality=90&strip=all&crop=0,0,100,100"
-        },
-        {
-          "title": "Ian Machado Garry hopes UFC Saudi Arabia knockout win impressed Dana White, but ‘he controls the narrative’",
-          "link": "https://www.mmafighting.com/ufc/525020/ian-machado-garry-hopes-ufc-saudi-arabia-knockout-win-impressed-dana-white-but-he-controls-the-narrative",
-          "date": "2026-12-08T16:00:00.000Z",
-          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/gettyimages-2290665743.jpg?quality=90&strip=all&crop=0,0,100,100"
         }
       ]
     },
@@ -93,40 +94,40 @@
       "site": "https://www.sherdog.com/",
       "items": [
         {
-          "title": "Alex Pereira '100% certain' UFC 335 win will earn him a title shot",
-          "link": "https://www.sherdog.com/news/news/Alex-Pereira-10037-certain-UFC-335-win-will-earn-him-a-title-shot-203914",
-          "date": "2026-12-08T19:53:00.000Z",
-          "image": "https://www1-cdn.sherdog.com/_images/headers/20261208075300_poatan.JPG"
+          "title": "'Nothing happened': Charles Oliveira plays down UFC 335 cut talk",
+          "link": "https://www.sherdog.com/news/news/Nothing-happened-Charles-Oliveira-plays-down-UFC-335-cut-talk-203925",
+          "date": "2026-12-09T04:30:04.000Z",
+          "image": "https://www1-cdn.sherdog.com/_images/headers/20261209043004_oli_on_cut.JPG"
         },
         {
-          "title": "Eddie Hearn alleges contract breach over UFC's role in Fury-Joshua",
-          "link": "https://www.sherdog.com/news/news/Eddie-Hearn-alleges-contract-breach-over-UFCs-role-in-FuryJoshua-203913",
-          "date": "2026-12-08T19:42:53.000Z",
-          "image": "https://www1-cdn.sherdog.com/_images/headers/20261208074253_hearn.JPG"
+          "title": "Ian Garry's game plan for Yaroslav Amosov included a fourth-round knockout",
+          "link": "https://www.sherdog.com/news/news/Ian-Garrys-game-plan-for-Yaroslav-Amosov-included-a-fourthround-knockout-203924",
+          "date": "2026-12-09T04:19:24.000Z",
+          "image": "https://www1-cdn.sherdog.com/_images/headers/20261209041924_ian_garry_game_plan_prediction.JPG"
         },
         {
-          "title": "UFC 335 broadcast team, commentators & Paramount+ streaming schedule",
-          "link": "https://www.sherdog.com/news/news/UFC-335-broadcast-team-commentators-Paramount43-streaming-schedule-203912",
-          "date": "2026-12-08T19:17:44.000Z",
-          "image": "https://www1-cdn.sherdog.com/_images/headers/20261208071744_rogan.JPG"
+          "title": "Former UFC champ questions whether Alex Pereira belongs at heavyweight",
+          "link": "https://www.sherdog.com/news/news/Former-UFC-champ-questions-whether-Alex-Pereira-belongs-at-heavyweight-203923",
+          "date": "2026-12-09T04:07:04.000Z",
+          "image": "https://www1-cdn.sherdog.com/_images/headers/20261209040705_belal_says_poatan_is_too_small.JPG"
         },
         {
-          "title": "Exclusive: Charles Oliveira spots an opening for Alex Pereira at UFC 335",
-          "link": "https://www.sherdog.com/news/news/Exclusive-Charles-Oliveira-spots-an-opening-for-Alex-Pereira-at-UFC-335-203911",
-          "date": "2026-12-08T19:06:58.000Z",
-          "image": "https://www1-cdn.sherdog.com/_images/headers/20261208070658_pavlovich.JPG"
+          "title": "Diego Lopes has no interest in making peace with the Fighting Nerds",
+          "link": "https://www.sherdog.com/news/news/Diego-Lopes-has-no-interest-in-making-peace-with-the-Fighting-Nerds-203922",
+          "date": "2026-12-09T03:51:06.000Z",
+          "image": "https://www1-cdn.sherdog.com/_images/headers/20261209035106_lopes_beef_fighting_nerds.JPG"
         },
         {
-          "title": "Ian Garry dismisses talk of UFC tensions: 'There is nobody more loyal'",
-          "link": "https://www.sherdog.com/news/news/Ian-Garry-dismisses-talk-of-UFC-tensions-There-is-nobody-more-loyal-203910",
-          "date": "2026-12-08T18:46:02.000Z",
-          "image": "https://www1-cdn.sherdog.com/_images/headers/20261208064603_ian.JPG"
+          "title": "Recently arrested rapper joins King Green's corner at UFC 335",
+          "link": "https://www.sherdog.com/news/news/Recently-arrested-rapper-joins-King-Greens-corner-at-UFC-335-203921",
+          "date": "2026-12-09T03:35:03.000Z",
+          "image": "https://www1-cdn.sherdog.com/_images/headers/20261209033503_king_green_blueface.JPG"
         },
         {
-          "title": "Dana White says he called Barack Obama to apologize over Hokit remarks",
-          "link": "https://www.sherdog.com/news/news/Dana-White-says-he-called-Barack-Obama-to-apologize-over-Hokit-remarks-203909",
-          "date": "2026-12-08T18:34:43.000Z",
-          "image": "https://www1-cdn.sherdog.com/_images/headers/20261208063443_obamas.JPG"
+          "title": "Belal Muhammad warns Charles Oliveira against trading with Diego Lopes",
+          "link": "https://www.sherdog.com/news/news/Belal-Muhammad-warns-Charles-Oliveira-against-trading-with-Diego-Lopes-203920",
+          "date": "2026-12-09T03:06:33.000Z",
+          "image": "https://www1-cdn.sherdog.com/_images/headers/20261209030633_oli_lopes_game_plan.JPG"
         }
       ]
     }
