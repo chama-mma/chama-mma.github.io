@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T10:13:12.141Z",
+  "generatedAt": "2026-12-13T02:09:09.128Z",
   "sources": [
     {
       "id": "bloodyelbow",
@@ -42,7 +42,8 @@
           "date": "2026-12-12T03:18:54.000Z",
           "image": "https://cdn1.bloodyelbow.com/uploads/1/2026/12/GettyImages-2308878518-scaled.jpg"
         }
-      ]
+      ],
+      "stale": true
     },
     {
       "id": "mmafighting",
@@ -50,40 +51,40 @@
       "site": "https://www.mmafighting.com/",
       "items": [
         {
-          "title": "UFC 335 Results: Oliveira vs. Lopes",
+          "title": "UFC 335 live blog: Damian Pinas vs. Christopher Ewert",
+          "link": "https://www.mmafighting.com/ufc/525936/ufc-335-live-blog-damian-pinas-vs-christopher-ewert",
+          "date": "2026-12-13T02:00:19.000Z",
+          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/gettyimages-2309439789.jpg?quality=90&strip=all&crop=0,0,100,100"
+        },
+        {
+          "title": "LIVE! UFC 335 Results: Oliveira vs. Lopes",
           "link": "https://www.mmafighting.com/ufc/525699/ufc-335-results-oliveira-vs-lopes",
-          "date": "2026-12-12T05:00:00.000Z",
+          "date": "2026-12-13T01:32:00.000Z",
           "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/gettyimages-2309434883.jpg?quality=90&strip=all&crop=0,0,100,100"
         },
         {
-          "title": "‘$200 million hugging contest’: Pros condemn Anthony Joshua’s decision over Tyson Fury",
-          "link": "https://www.mmafighting.com/boxing/525887/200-million-hugging-contest-pros-react-to-anthony-joshua-decision-over-tyson-fury",
-          "date": "2026-12-12T03:36:24.000Z",
-          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/gettyimages-2308881111.jpg?quality=90&strip=all&crop=0,0,100,100"
+          "title": "UFC 335 video: Michelle Montague breaks Jacqueline Cavalcanti’s arm after wild slip",
+          "link": "https://www.mmafighting.com/ufc/525973/ufc-335-video-michelle-montague-breaks-jacqueline-cavalcantis-arm-after-wild-slip",
+          "date": "2026-12-13T00:16:55.000Z",
+          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/gettyimages-2309575565.jpg?quality=90&strip=all&crop=0,0,100,100"
         },
         {
-          "title": "Anthony Joshua dominates Tyson Fury over 12 rounds in lackluster fight",
-          "link": "https://www.mmafighting.com/boxing/525799/anthony-joshua-dominates-tyson-fury-over-12-rounds-in-lackluster-fight",
-          "date": "2026-12-12T03:06:11.000Z",
-          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/gettyimages-2308878390.jpg?quality=90&strip=all&crop=0,0,100,100"
+          "title": "Roque Conceicao: UFC 335 opponent ‘looking for revenge’ after I beat his friend on Contender Series",
+          "link": "https://www.mmafighting.com/ufc/525610/roque-conceicao-ufc-335-opponent-looking-for-revenge-after-i-beat-his-friend-on-contender-series",
+          "date": "2026-12-12T20:00:00.000Z",
+          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/gettyimages-2298970709.jpg?quality=90&strip=all&crop=0,0,100,100"
         },
         {
-          "title": "Tyson Fury vs. Anthony Joshua full fight video highlights",
-          "link": "https://www.mmafighting.com/boxing/525795/tyson-fury-vs-anthony-joshua-full-fight-video-highlights-boxing",
-          "date": "2026-12-12T02:52:47.000Z",
-          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/gettyimages-2308878554.jpg?quality=90&strip=all&crop=0,0,100,100"
+          "title": "Jorge Masvidal defends Charles Oliveira’s style in ‘BMF’ title fight against Max Holloway",
+          "link": "https://www.mmafighting.com/ufc/525748/jorge-masvidal-defends-charles-oliveiras-style-in-bmf-title-fight-against-max-holloway",
+          "date": "2026-12-12T18:00:00.000Z",
+          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/03/gettyimages-2265358611.jpg?quality=90&strip=all&crop=0,0,100,100"
         },
         {
-          "title": "Video: Martin Bakole demolishes Deontay Wilder with brutal 3rd round knockout in Fury vs. Joshua co-main event",
-          "link": "https://www.mmafighting.com/boxing/525753/video-martin-bakole-demolishes-deontay-wilder-with-brutal-3rd-round-knockout-in-fury-vs-joshua-co-main-event",
-          "date": "2026-12-12T01:24:15.000Z",
-          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/gettyimages-2308873869.jpg?quality=90&strip=all&crop=0,0,100,100"
-        },
-        {
-          "title": "Fury vs. Joshua Results: Live updates of the undercard and main event",
-          "link": "https://www.mmafighting.com/boxing/525565/fury-vs-joshua-results-live-updates-of-the-undercard-and-main-event",
-          "date": "2026-12-12T01:18:00.000Z",
-          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/gettyimages-2309069154.jpg?quality=90&strip=all&crop=0,0,100,100"
+          "title": "UFC 335: Charles Oliveira vs. Diego Lopes LIVE stream watch party",
+          "link": "https://www.mmafighting.com/ufc/525031/ufc-335-charles-oliveira-vs-diego-lopes-live-stream-watch-party",
+          "date": "2026-12-12T17:00:00.000Z",
+          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/04/gettyimages-2265360527.jpg?quality=90&strip=all&crop=0,0,100,100"
         }
       ]
     },
@@ -97,6 +98,12 @@
           "link": "https://www.sherdog.com/news/news/UFC-335-Oliveira-vs-Lopes-playbyplay-results-round-scoring-203971",
           "date": "2026-12-12T23:57:07.000Z",
           "image": "https://www1-cdn.sherdog.com/_images/headers/20261211093907_ufc_pbp.JPG"
+        },
+        {
+          "title": "David Samuel stops Shido Boris Esperanca in PFL Africa 4: 2026 Finals headliner",
+          "link": "https://www.sherdog.com/news/news/David-Samuel-stops-Shido-Boris-Esperanca-in-PFL-Africa-4-2026-Finals-headliner-203970",
+          "date": "2026-12-12T22:12:08.000Z",
+          "image": "https://www1-cdn.sherdog.com/_images/headers/20261212094317_Untitled3.JPG"
         },
         {
           "title": "Anthony Joshua beats Tyson Fury by majority decision as Cardiff boos",
@@ -121,12 +128,6 @@
           "link": "https://www.sherdog.com/news/news/Diani-upends-Zouad-captures-170pound-title-in-PFL-MENA-12-headliner-203965",
           "date": "2026-12-11T18:26:39.000Z",
           "image": "https://www1-cdn.sherdog.com/_images/headers/20261211065328_Untitled1.JPG"
-        },
-        {
-          "title": "PFL Africa 4 weigh-in results: 3 title fights set; 1 fighter heavy",
-          "link": "https://www.sherdog.com/news/news/PFL-Africa-4-weighin-results-3-title-fights-set-1-fighter-heavy-203962",
-          "date": "2026-12-11T15:32:01.000Z",
-          "image": "https://www1-cdn.sherdog.com/_images/headers/20261211040414_Screenshot_20261211_at_10_39_32AM.JPG"
         }
       ]
     }
