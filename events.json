@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T16:21:43.984Z",
+  "updated": "2026-12-14T06:36:48.751Z",
   "source": "https://www.ufc.com/events",
   "events": [
     {
@@ -54,7 +54,7 @@
     },
     {
       "name": "UFC 337",
-      "main": "",
+      "main": "Strickland vs Imavov",
       "start": "2027-02-21T01:00:00.000Z",
       "prelims": "2027-02-20T23:00:00.000Z",
       "venue": "Kia Center",
