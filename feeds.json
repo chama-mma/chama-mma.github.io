@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T10:44:18.784Z",
+  "generatedAt": "2026-12-16T20:07:19.833Z",
   "sources": [
     {
       "id": "bloodyelbow",
@@ -42,7 +42,8 @@
           "date": "2026-12-15T20:00:00.000Z",
           "image": "https://cdn1.bloodyelbow.com/uploads/1/2025/09/GettyImages-2233954374-scaled.jpg"
         }
-      ]
+      ],
+      "stale": true
     },
     {
       "id": "mmafighting",
@@ -50,40 +51,40 @@
       "site": "https://www.mmafighting.com/",
       "items": [
         {
+          "title": "UFC returns to London for Fight Night event in March",
+          "link": "https://www.mmafighting.com/ufc/526730/ufc-returns-to-london-for-fight-night-event-in-march",
+          "date": "2026-12-16T18:00:00.000Z",
+          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/gettyimages-2267731859.jpg?quality=90&strip=all&crop=0,0,100,100"
+        },
+        {
+          "title": "Jacqueline Cavalcanti avoids injury in UFC 335 loss, blasts Kayla Harrison, Michelle Montague for ‘absolutely ridiculous’ post-fight mocking",
+          "link": "https://www.mmafighting.com/ufc/526700/jacqueline-cavalcanti-avoids-injury-in-ufc-335-loss-blasts-kayla-harrison-michelle-montague-for-absolutely-ridiculous-post-fight-mocking",
+          "date": "2026-12-16T17:00:00.000Z",
+          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/gettyimages-2309575673.jpg?quality=90&strip=all&crop=0,0,100,100"
+        },
+        {
+          "title": "Charles Oliveira explains why he cried during UFC 335 weight cut, promises to ‘come back better’",
+          "link": "https://www.mmafighting.com/ufc/526695/charles-oliveira-explains-why-he-cried-during-ufc-335-weight-cut-promises-to-come-back-better",
+          "date": "2026-12-16T15:00:00.000Z",
+          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/Captura-de-Tela-2026-12-16-as-07.42.02.png?quality=90&strip=all&crop=0,0,100,100"
+        },
+        {
+          "title": "Britain Hart explains why she gave up gold and left BKFC: ‘I was actually a little shocked myself’",
+          "link": "https://www.mmafighting.com/bkfc/526674/britain-hart-explains-why-she-gave-up-gold-and-left-bkfc-for-a-new-home-with-bkb",
+          "date": "2026-12-16T14:00:00.000Z",
+          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/chorus/uploads/chorus_asset/file/24957560/bkfc39weighin_40.jpeg?quality=90&strip=all&crop=0,0,100,100"
+        },
+        {
+          "title": "Morning Report: Bo Nickal accuses Yoel Romero of cheating on scale ahead of RAF weight miss",
+          "link": "https://www.mmafighting.com/raf-wrestling/526624/morning-report-bo-nickal-accuses-yoel-romero-of-cheating-on-scale-ahead-of-raf-weight-miss",
+          "date": "2026-12-16T13:00:00.000Z",
+          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/01/Yoel-Romero-vs-Bo-Nickal.jpg?quality=90&strip=all&crop=0,0,100,100"
+        },
+        {
           "title": "UFC 337: Strickland vs. Imavov 2 adds battle of bantamweight veterans",
           "link": "https://www.mmafighting.com/ufc/526657/ufc-337-strickland-vs-imavov-2-adds-battle-of-bantamweight-veterans",
           "date": "2026-12-16T00:00:00.000Z",
           "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/gettyimages-2296145942.jpg?quality=90&strip=all&crop=0,0,100,100"
-        },
-        {
-          "title": "On To the Next One: What’s next for Alex Pereira, Diego Lopes after UFC 335?",
-          "link": "https://www.mmafighting.com/ufc/526450/on-to-the-next-one-whats-next-for-alex-pereira-diego-lopes-after-ufc-335",
-          "date": "2026-12-15T23:00:00.000Z",
-          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/ottno335clean.jpg?quality=90&strip=all&crop=0,0,100,100"
-        },
-        {
-          "title": "UFC Kazakhstan announced for 2027",
-          "link": "https://www.mmafighting.com/ufc/526495/ufc-kazakhstan-announced-for-2027",
-          "date": "2026-12-15T22:00:00.000Z",
-          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/gettyimages-2188810754.jpg?quality=90&strip=all&crop=0,0,100,100"
-        },
-        {
-          "title": "Contender Series UFC contract winner receives 6-month suspension for failed drug test",
-          "link": "https://www.mmafighting.com/ufc/526650/contender-series-ufc-contract-winner-receives-6-month-suspension-for-failed-drug-test",
-          "date": "2026-12-15T21:00:00.000Z",
-          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/gettyimages-2295248920.jpg?quality=90&strip=all&crop=0,0,100,100"
-        },
-        {
-          "title": "Damian Pinas likes Israel Adesanya matchup even though ‘I feel sad for the man’",
-          "link": "https://www.mmafighting.com/ufc/526462/damian-pinas-likes-israel-adesanya-matchup-even-though-i-feel-sad-for-the-man",
-          "date": "2026-12-15T20:00:00.000Z",
-          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/gettyimages-2309592081.jpg?quality=90&strip=all&crop=0,0,100,100"
-        },
-        {
-          "title": "Usman Nurmagomedov hints at upcoming ‘good news’",
-          "link": "https://www.mmafighting.com/pfl/526637/usman-nurmagomedov-hints-at-upcoming-good-news",
-          "date": "2026-12-15T19:00:00.000Z",
-          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/gettyimages-2259851604.jpg?quality=90&strip=all&crop=0,0,100,100"
         }
       ]
     },
@@ -92,6 +93,30 @@
       "name": "Sherdog",
       "site": "https://www.sherdog.com/",
       "items": [
+        {
+          "title": "Charles Oliveira says he was grieving Allan Nascimento at UFC 335",
+          "link": "https://www.sherdog.com/news/news/Charles-Oliveira-says-he-was-grieving-Allan-Nascimento-at-UFC-335-204032",
+          "date": "2026-12-16T19:25:30.000Z",
+          "image": "https://www1-cdn.sherdog.com/_images/headers/20261216072530_oliveira.JPG"
+        },
+        {
+          "title": "Renato Moicano says a Diego Lopes fight makes no sense after UFC 335",
+          "link": "https://www.sherdog.com/news/news/Renato-Moicano-says-a-Diego-Lopes-fight-makes-no-sense-after-UFC-335-204031",
+          "date": "2026-12-16T18:54:42.000Z",
+          "image": "https://www1-cdn.sherdog.com/_images/headers/20261216065442_moicano.JPG"
+        },
+        {
+          "title": "Bo Nickal says Yoel Romero tried to influence the scale at RAF 5",
+          "link": "https://www.sherdog.com/news/news/Bo-Nickal-says-Yoel-Romero-tried-to-influence-the-scale-at-RAF-5-204030",
+          "date": "2026-12-16T18:42:51.000Z",
+          "image": "https://www1-cdn.sherdog.com/_images/headers/20261216064251_bo.JPG"
+        },
+        {
+          "title": "UFC 337 adds Caio Borralho vs. Gregory Rodrigues, Barber vs. Judice",
+          "link": "https://www.sherdog.com/news/news/UFC-337-adds-Caio-Borralho-vs-Gregory-Rodrigues-Barber-vs-Judice-204029",
+          "date": "2026-12-16T18:29:04.000Z",
+          "image": "https://www1-cdn.sherdog.com/_images/headers/20261216062904_337.JPG"
+        },
         {
           "title": "Jon Jones labels Alex Pereira a ‘class example’ for other UFC fighters",
           "link": "https://www.sherdog.com/news/news/Jon-Jones-labels-Alex-Pereira-a-class-example-for-other-UFC-fighters-204027",
@@ -103,30 +128,6 @@
           "link": "https://www.sherdog.com/news/news/Former-UFC-champ-makes-bold-Diego-Lopes-prediction-after-Charles-Oliveira-KO-204026",
           "date": "2026-12-16T04:23:35.000Z",
           "image": "https://www1-cdn.sherdog.com/_images/headers/20261216042335_lopes_lightweight_title_shot.JPG"
-        },
-        {
-          "title": "Sean O’Malley questions logic behind proposed oblique kick ban",
-          "link": "https://www.sherdog.com/news/news/Sean-OMalley-questions-logic-behind-proposed-oblique-kick-ban-204025",
-          "date": "2026-12-16T04:05:22.000Z",
-          "image": "https://www1-cdn.sherdog.com/_images/headers/20261216040523_suga_on_oblique_kicks.JPG"
-        },
-        {
-          "title": "Malcolm Wellmaker reveals UFC's reaction to Fight of the Night performance",
-          "link": "https://www.sherdog.com/news/news/Malcolm-Wellmaker-reveals-UFCs-reaction-to-Fight-of-the-Night-performance-204024",
-          "date": "2026-12-16T03:41:38.000Z",
-          "image": "https://www1-cdn.sherdog.com/_images/headers/20261216034138_wellmaker_ufc_future_on.JPG"
-        },
-        {
-          "title": "Sean O’Malley reveals why Ryan Garcia boxing match is no longer realistic",
-          "link": "https://www.sherdog.com/news/news/Sean-OMalley-reveals-why-Ryan-Garcia-boxing-match-is-no-longer-realistic-204023",
-          "date": "2026-12-16T03:21:26.000Z",
-          "image": "https://www1-cdn.sherdog.com/_images/headers/20261216032126_omalley_no_longer_int_in_garcia.JPG"
-        },
-        {
-          "title": "Charles Jourdain vs. Rob Font added to UFC 337 fight card",
-          "link": "https://www.sherdog.com/news/news/Charles-Jourdain-vs-Rob-Font-added-to-UFC-337-fight-card-204022",
-          "date": "2026-12-16T03:03:10.000Z",
-          "image": "https://www1-cdn.sherdog.com/_images/headers/20261216030310_jourdain_v_font_337.JPG"
         }
       ]
     }
