@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T07:40:26.253Z",
+  "generatedAt": "2026-12-17T14:47:13.839Z",
   "sources": [
     {
       "id": "bloodyelbow",
@@ -42,13 +42,26 @@
           "date": "2026-12-16T21:00:00.000Z",
           "image": "https://cdn1.bloodyelbow.com/uploads/1/2026/12/tom-breese-1797436357199.jpg"
         }
-      ]
+      ],
+      "stale": true
     },
     {
       "id": "mmafighting",
       "name": "MMA Fighting",
       "site": "https://www.mmafighting.com/",
       "items": [
+        {
+          "title": "Alistair Overeem gets new opponent for Jake Paul vs. Cedric Doumbe card",
+          "link": "https://www.mmafighting.com/boxing/526786/alistair-overeem-gets-new-opponent-for-jake-paul-vs-cedric-doumbe-card",
+          "date": "2026-12-17T14:30:00.000Z",
+          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/gettyimages-1300757444.jpg?quality=90&strip=all&crop=0,0,100,100"
+        },
+        {
+          "title": "Anything but fighting: Brandon Moreno loves Pokemon cards, LEGO, MCU movies, more",
+          "link": "https://www.mmafighting.com/ufc/522048/anything-but-fighting-brandon-moreno-loves-pokemon-cards-lego-mcu-movies-more",
+          "date": "2026-12-17T14:00:00.000Z",
+          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/11/ABF-MORENO.jpg?quality=90&strip=all&crop=0,0,100,100"
+        },
         {
           "title": "RAF 16 match card, start time for Khamzat Chimaev vs. Rashad Evans",
           "link": "https://www.mmafighting.com/raf-wrestling/526520/raf-16-match-card-start-time-for-khamzat-chimaev-vs-rashad-evans",
@@ -72,18 +85,6 @@
           "link": "https://www.mmafighting.com/ufc/526750/dana-white-not-sold-conor-mcgregor-actually-comes-back-for-another-fight",
           "date": "2026-12-16T20:01:12.000Z",
           "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2025/08/gettyimages-1327725142.jpg?quality=90&strip=all&crop=0,0,100,100"
-        },
-        {
-          "title": "UFC returns to London for Fight Night event in March",
-          "link": "https://www.mmafighting.com/ufc/526730/ufc-returns-to-london-for-fight-night-event-in-march",
-          "date": "2026-12-16T18:00:00.000Z",
-          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/gettyimages-2267731859.jpg?quality=90&strip=all&crop=0,0,100,100"
-        },
-        {
-          "title": "Jacqueline Cavalcanti avoids injury in UFC 335 loss, blasts Kayla Harrison, Michelle Montague for ‘absolutely ridiculous’ post-fight mocking",
-          "link": "https://www.mmafighting.com/ufc/526700/jacqueline-cavalcanti-avoids-injury-in-ufc-335-loss-blasts-kayla-harrison-michelle-montague-for-absolutely-ridiculous-post-fight-mocking",
-          "date": "2026-12-16T17:00:00.000Z",
-          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/gettyimages-2309575673.jpg?quality=90&strip=all&crop=0,0,100,100"
         }
       ]
     },
@@ -92,6 +93,12 @@
       "name": "Sherdog",
       "site": "https://www.sherdog.com/",
       "items": [
+        {
+          "title": "BKB announces Julian Fernandez vs. Fernando Galvan title fight for Mexico return",
+          "link": "https://www.sherdog.com/news/news/BKB-announces-Julian-Fernandez-vs-Fernando-Galvan-title-fight-for-Mexico-return-204044",
+          "date": "2026-12-17T09:00:05.000Z",
+          "image": "https://www1-cdn.sherdog.com/_images/headers/20261217044615_BKB_announces_Julian_Fernandez_vs__Fernando_Galvan.JPG"
+        },
         {
           "title": "'I was throwing punches blind': Ilia Topuria details Justin Gaethje fight injuries",
           "link": "https://www.sherdog.com/news/news/I-was-throwing-punches-blind-Ilia-Topuria-details-Justin-Gaethje-fight-injuries-204043",
@@ -121,12 +128,6 @@
           "link": "https://www.sherdog.com/news/news/Michelle-Montague-rules-out-fighting-teammates-Kayla-Harrison-and-Bia-Mesquita-204039",
           "date": "2026-12-17T03:20:52.000Z",
           "image": "https://www1-cdn.sherdog.com/_images/headers/20261217032052_michelle_on_att_teamamtes.JPG"
-        },
-        {
-          "title": "Belal Muhammad questions Charles Oliveira's durability at lightweight",
-          "link": "https://www.sherdog.com/news/news/Belal-Muhammad-questions-Charles-Oliveiras-durability-at-lightweight-204038",
-          "date": "2026-12-17T03:00:32.000Z",
-          "image": "https://www1-cdn.sherdog.com/_images/headers/20261217030032_olioveira_weight_cut_belal.JPG"
         }
       ]
     }
