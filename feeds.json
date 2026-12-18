@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T22:59:16.620Z",
+  "generatedAt": "2026-12-18T01:59:33.752Z",
   "sources": [
     {
       "id": "bloodyelbow",
@@ -42,13 +42,26 @@
           "date": "2026-12-17T18:00:00.000Z",
           "image": "https://cdn1.bloodyelbow.com/uploads/1/2026/12/UFC-2027-champions.png"
         }
-      ]
+      ],
+      "stale": true
     },
     {
       "id": "mmafighting",
       "name": "MMA Fighting",
       "site": "https://www.mmafighting.com/",
       "items": [
+        {
+          "title": "Mitch McKee wants RAF match with Danny Sabatello or ‘one of those UFC guys’ after PFL title fight",
+          "link": "https://www.mmafighting.com/pfl/526589/mitch-mckee-wants-raf-match-with-danny-sabatello-or-one-of-those-ufc-guys-after-pfl-title-fight",
+          "date": "2026-12-18T01:00:00.000Z",
+          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/PFL_20260411_C1N07235_1.jpg?quality=90&strip=all&crop=0,0,100,100"
+        },
+        {
+          "title": "RAF executives explain why Umar Nurmagomedov was brought back after Abu Dhabi brawl and imprisonment",
+          "link": "https://www.mmafighting.com/raf-wrestling/526887/raf-executives-explain-why-umar-nurmagomedov-was-brought-back-after-abu-dhabi-brawl-and-imprisonment",
+          "date": "2026-12-17T23:00:00.000Z",
+          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/08/gettyimages-2292564700.jpg?quality=90&strip=all&crop=0,0,100,100"
+        },
         {
           "title": "Khamzat Chimaev not interested in UFC 337 backup role for Strickland vs. Imavov 2: ‘That’s my belt’",
           "link": "https://www.mmafighting.com/ufc/526867/khamzat-chimaev-not-interested-in-ufc-337-backup-role-for-strickland-vs-imavov-2-thats-my-belt",
@@ -72,18 +85,6 @@
           "link": "https://www.mmafighting.com/ufc/526710/new-bmf-champ-diego-lopes-receives-heros-welcome-home-after-ufc-335-knockout-win-over-charles-oliveira",
           "date": "2026-12-17T17:00:00.000Z",
           "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/Captura-de-Tela-2026-12-16-as-10.05.36.png?quality=90&strip=all&crop=0,0,100,100"
-        },
-        {
-          "title": "Dana White: ‘I’m anti-everything’ Josh Hokit does ‘except for the way he fights’",
-          "link": "https://www.mmafighting.com/ufc/526753/dana-white-im-anti-everything-josh-hokit-does-except-for-the-way-he-fights",
-          "date": "2026-12-17T16:00:00.000Z",
-          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/gettyimages-2305178960.jpg?quality=90&strip=all&crop=0,0,100,100"
-        },
-        {
-          "title": "Ilia Topuria admits he was ‘throwing punches blind’ during UFC White House loss to Justin Gaethje",
-          "link": "https://www.mmafighting.com/ufc/526810/ilia-topuria-admits-he-was-throwing-punches-blind-during-ufc-white-house-loss-to-justin-gaethje",
-          "date": "2026-12-17T15:03:54.000Z",
-          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/06/gettyimages-2281640460.jpg?quality=90&strip=all&crop=0,0,100,100"
         }
       ]
     },
@@ -93,40 +94,40 @@
       "site": "https://www.sherdog.com/",
       "items": [
         {
-          "title": "Boris Mbarga Atangana eyes finish as Bryan Battle seeks a statement at PFL Lyon",
-          "link": "https://www.sherdog.com/news/news/Boris-Mbarga-Atangana-eyes-finish-as-Bryan-Battle-seeks-a-statement-at-PFL-Lyon-204051",
-          "date": "2026-12-17T20:52:54.000Z",
-          "image": "https://www1-cdn.sherdog.com/_images/headers/20261217085254_Untitled1.JPG"
+          "title": "Khamzat Chimaev on Bo Nickal before Pyfer bout: ‘He’s not on my level’",
+          "link": "https://www.sherdog.com/news/news/Khamzat-Chimaev-on-Bo-Nickal-before-Pyfer-bout-Hes-not-on-my-level-204060",
+          "date": "2026-12-18T01:31:09.000Z",
+          "image": "https://www1-cdn.sherdog.com/_images/headers/20261218013109_Untitled3.PNG"
         },
         {
-          "title": "Damian Pinas’ coach sees grappling gains behind his UFC knockout run",
-          "link": "https://www.sherdog.com/news/news/Damian-Pinas-coach-sees-grappling-gains-behind-his-UFC-knockout-run-204050",
-          "date": "2026-12-17T20:40:42.000Z",
-          "image": "https://www1-cdn.sherdog.com/_images/headers/20261217084042_Untitled3.JPG"
+          "title": "Petr Yan leads Merab Dvalishvili 2-1 as Merab pushes for a fourth fight",
+          "link": "https://www.sherdog.com/news/news/Petr-Yan-leads-Merab-Dvalishvili-21-as-Merab-pushes-for-a-fourth-fight-204059",
+          "date": "2026-12-18T01:22:35.000Z",
+          "image": "https://www1-cdn.sherdog.com/_images/headers/20261218012235_20251207062411_GettyImages2250454915.JPEG"
         },
         {
-          "title": "Taylor Lapilus chases PFL gold at home against unbeaten Mitchell McKee",
-          "link": "https://www.sherdog.com/news/news/Taylor-Lapilus-chases-PFL-gold-at-home-against-unbeaten-Mitchell-McKee-204049",
-          "date": "2026-12-17T20:17:19.000Z",
-          "image": "https://www1-cdn.sherdog.com/_images/headers/20261217081719_Untitled2.JPG"
+          "title": "Jacqueline Cavalcanti says MRI shows no significant arm damage after UFC 335",
+          "link": "https://www.sherdog.com/news/news/Jacqueline-Cavalcanti-says-MRI-shows-no-significant-arm-damage-after-UFC-335-204058",
+          "date": "2026-12-18T01:02:32.000Z",
+          "image": "https://www1-cdn.sherdog.com/_images/headers/20261218010232_caval.PNG"
         },
         {
-          "title": "Dana White questions whether Conor McGregor can gear up for a UFC return",
-          "link": "https://www.sherdog.com/news/news/Dana-White-questions-whether-Conor-McGregor-can-gear-up-for-a-UFC-return-204047",
-          "date": "2026-12-17T19:52:40.000Z",
-          "image": "https://www1-cdn.sherdog.com/_images/headers/20261217075241_20240713072938_20240622210635_Q1A5375.JPEG"
+          "title": "Merab Dvalishvili rooting for Sean O’Malley in potential Petr Yan rematch",
+          "link": "https://www.sherdog.com/news/news/Merab-Dvalishvili-rooting-for-Sean-OMalley-in-potential-Petr-Yan-rematch-204057",
+          "date": "2026-12-18T00:40:43.000Z",
+          "image": "https://www1-cdn.sherdog.com/_images/headers/20261218124043_e.JPEG"
         },
         {
-          "title": "Alistair Overeem to box Errol Zimmerman after Jimi Manuwa withdraws",
-          "link": "https://www.sherdog.com/news/news/Alistair-Overeem-to-box-Errol-Zimmerman-after-Jimi-Manuwa-withdraws-204046",
-          "date": "2026-12-17T19:41:47.000Z",
-          "image": "https://www1-cdn.sherdog.com/_images/headers/20261217074147_overeem.JPG"
+          "title": "Paulo Costa defends Charles Oliveira, calls for an Ilia Topuria rematch",
+          "link": "https://www.sherdog.com/news/news/Paulo-Costa-defends-Charles-Oliveira-calls-for-an-Ilia-Topuria-rematch-204055",
+          "date": "2026-12-18T00:15:19.000Z",
+          "image": "https://www1-cdn.sherdog.com/_images/headers/20261218121519_3.JPEG"
         },
         {
-          "title": "Dana White criticizes Josh Hokit’s persona, gives him credit for fighting",
-          "link": "https://www.sherdog.com/news/news/Dana-White-criticizes-Josh-Hokits-persona-gives-him-credit-for-fighting-204048",
-          "date": "2026-12-17T19:41:45.000Z",
-          "image": "https://www1-cdn.sherdog.com/_images/headers/20261217080538_dana.JPG"
+          "title": "Aljamain Sterling proposes hearings for fighters to challenge MMA scoring",
+          "link": "https://www.sherdog.com/news/news/Aljamain-Sterling-proposes-hearings-for-fighters-to-challenge-MMA-scoring-204054",
+          "date": "2026-12-18T00:05:54.000Z",
+          "image": "https://www1-cdn.sherdog.com/_images/headers/20261218120554_sterling.JPEG"
         }
       ]
     }
