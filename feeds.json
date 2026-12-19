@@ -1,11 +1,17 @@
 {
-  "generatedAt": "2026-12-18T22:57:23.970Z",
+  "generatedAt": "2026-12-19T01:54:17.615Z",
   "sources": [
     {
       "id": "bloodyelbow",
       "name": "Bloody Elbow",
       "site": "https://bloodyelbow.com/",
       "items": [
+        {
+          "title": "Floyd Mayweather bets $1million on Jake Paul to lose boxing comeback after broken jaw",
+          "link": "https://bloodyelbow.com/2026/12/18/floyd-mayweather-bets-1million-on-jake-paul-to-lose-boxing-comeback-after-broken-jaw/",
+          "date": "2026-12-18T23:30:03.000Z",
+          "image": "https://cdn1.bloodyelbow.com/uploads/1/2025/03/GettyImages-1232730454-scaled.jpg"
+        },
         {
           "title": "King Azoulay vs Natan Marcon Misfits Boxing LIVE Stream info, updates and more from Nashville grudge match",
           "link": "https://bloodyelbow.com/2026/12/18/king-azoulay-vs-natan-marcon-misfits-boxing-live-stream-info-updates-and-more-from-nashville-grudge-match/",
@@ -35,12 +41,6 @@
           "link": "https://bloodyelbow.com/2026/12/18/dana-white-says-the-door-is-always-open-for-jon-jones-to-return-to-ufc-despite-arthritis-admission/",
           "date": "2026-12-18T17:00:00.000Z",
           "image": "https://cdn1.bloodyelbow.com/uploads/1/2025/01/GettyImages-1470858004-scaled.jpg"
-        },
-        {
-          "title": "Dana White says he will never allow open scoring in the UFC despite calls from fans",
-          "link": "https://bloodyelbow.com/2026/12/18/dana-white-says-he-will-never-allow-open-scoring-in-the-ufc-despite-calls-from-fans/",
-          "date": "2026-12-18T15:00:00.000Z",
-          "image": "https://cdn1.bloodyelbow.com/uploads/1/2026/09/GettyImages-2295989769-scaled.jpg"
         }
       ]
     },
@@ -50,10 +50,16 @@
       "site": "https://www.mmafighting.com/",
       "items": [
         {
-          "title": "GFL Results: Martinez vs. Cook",
+          "title": "LIVE! GFL Results: Martinez vs. Cook",
           "link": "https://www.mmafighting.com/gfl/526999/gfl-results-martinez-vs-cook",
-          "date": "2026-12-18T22:30:00.000Z",
-          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/chorus/uploads/chorus_asset/file/24727020/1248060684.jpg?quality=90&strip=all&crop=0,0,100,100"
+          "date": "2026-12-19T01:06:54.000Z",
+          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/11/gettyimages-1246777444.jpg?quality=90&strip=all&crop=0,0,100,100"
+        },
+        {
+          "title": "LIVE! Misfits Boxing Results: DeMoor vs. Arlovski",
+          "link": "https://www.mmafighting.com/boxing/526906/misfits-boxing-results-demoor-vs-arlovski-new-blood",
+          "date": "2026-12-19T01:03:00.000Z",
+          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/Screenshot-2026-12-17-at-9.44.49-PM.png?quality=90&strip=all&crop=0,0,100,100"
         },
         {
           "title": "Taylor Lapilus promises ‘big show’ against ‘boring’ wrestling style in PFL Lyon title fight",
@@ -78,12 +84,6 @@
           "link": "https://www.mmafighting.com/raf-wrestling/526991/raf-signs-ufc-champion-islam-makhachev",
           "date": "2026-12-18T18:15:08.000Z",
           "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/08/gettyimages-2290665803.jpg?quality=90&strip=all&crop=0,0,100,100"
-        },
-        {
-          "title": "Video: Erkebulan Toktar walks out with flaming hands before scoring highlight-reel knockout",
-          "link": "https://www.mmafighting.com/latest-news/526965/video-erkebulan-toktar-walks-out-with-flaming-hands-before-scoring-highlight-reel-knockout",
-          "date": "2026-12-18T17:00:00.000Z",
-          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/Screenshot-2026-12-18-at-10.09.32-AM.png?quality=90&strip=all&crop=0,0,100,100"
         }
       ]
     },
@@ -92,6 +92,12 @@
       "name": "Sherdog",
       "site": "https://www.sherdog.com/",
       "items": [
+        {
+          "title": "PFL Lyon ‘Lapilus vs. McKee’ play-by-play, results & round scoring",
+          "link": "https://www.sherdog.com/news/news/PFL-Lyon-Lapilus-vs-McKee-playbyplay-results-round-scoring-204067",
+          "date": "2026-12-19T20:12:08.000Z",
+          "image": "https://www1-cdn.sherdog.com/_images/headers/20261219014656_pfl_pbp.JPG"
+        },
         {
           "title": "PFL Lyon weigh-in results: Bantamweight title fight set",
           "link": "https://www.sherdog.com/news/news/PFL-Lyon-weighin-results-Bantamweight-title-fight-set-204064",
@@ -121,12 +127,6 @@
           "link": "https://www.sherdog.com/news/news/Merab-Dvalishvili-rooting-for-Sean-OMalley-in-potential-Petr-Yan-rematch-204057",
           "date": "2026-12-18T00:40:43.000Z",
           "image": "https://www1-cdn.sherdog.com/_images/headers/20261218124043_e.JPEG"
-        },
-        {
-          "title": "Paulo Costa defends Charles Oliveira, calls for an Ilia Topuria rematch",
-          "link": "https://www.sherdog.com/news/news/Paulo-Costa-defends-Charles-Oliveira-calls-for-an-Ilia-Topuria-rematch-204055",
-          "date": "2026-12-18T00:15:19.000Z",
-          "image": "https://www1-cdn.sherdog.com/_images/headers/20261218121519_3.JPEG"
         }
       ]
     }
