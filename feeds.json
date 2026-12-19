@@ -1,11 +1,23 @@
 {
-  "generatedAt": "2026-12-19T20:46:03.393Z",
+  "generatedAt": "2026-12-19T23:40:31.397Z",
   "sources": [
     {
       "id": "bloodyelbow",
       "name": "Bloody Elbow",
       "site": "https://bloodyelbow.com/",
       "items": [
+        {
+          "title": "UFC announcer Justin Bernard explains willingness to work event in Saudi Arabia amid conflict",
+          "link": "https://bloodyelbow.com/2026/12/19/ufc-announcer-justin-bernard-explains-willingness-to-work-event-in-saudi-arabia-amid-conflict/",
+          "date": "2026-12-19T22:00:00.000Z",
+          "image": "https://cdn1.bloodyelbow.com/uploads/1/2026/12/justin-bernard-1797697549245.jpg"
+        },
+        {
+          "title": "Paulo Costa tears into Fighting Nerds head coach and Caio Borralho in now-deleted rant",
+          "link": "https://bloodyelbow.com/2026/12/19/paulo-costa-tears-into-fighting-nerds-head-coach-and-caio-borralho-in-now-deleted-rant/",
+          "date": "2026-12-19T21:00:00.000Z",
+          "image": "https://cdn1.bloodyelbow.com/uploads/1/2026/09/GettyImages-2270632248-scaled.jpg"
+        },
         {
           "title": "Former UFC fighter Jack Shore explains decision to make competition return two years on from retirement",
           "link": "https://bloodyelbow.com/2026/12/19/former-ufc-fighter-jack-shore-explains-decision-to-make-competition-return-two-years-on-from-retirement/",
@@ -29,18 +41,6 @@
           "link": "https://bloodyelbow.com/2026/12/19/bkfc-president-reacts-to-dana-whites-recent-comments-on-conor-mcgregors-mindset/",
           "date": "2026-12-19T18:00:00.000Z",
           "image": "https://cdn1.bloodyelbow.com/uploads/1/2026/12/dana-white-conor-mcgregor-1797689317026.jpg"
-        },
-        {
-          "title": "Josh Hokit threatens to abandon his fan-friendly style after missing out on Fight of the Year award",
-          "link": "https://bloodyelbow.com/2026/12/19/josh-hokit-threatens-to-abandon-his-fan-friendly-style-after-missing-out-on-fight-of-the-year-award/",
-          "date": "2026-12-19T17:00:00.000Z",
-          "image": "https://cdn1.bloodyelbow.com/uploads/1/2026/10/GettyImages-2281623204-scaled.jpg"
-        },
-        {
-          "title": "Paddy Pimblett gets tapped out before teammate wins ‘King of the Mat’ tournament",
-          "link": "https://bloodyelbow.com/2026/12/19/paddy-pimblett-gets-tapped-out-before-teammate-wins-king-of-the-mat-tournament/",
-          "date": "2026-12-19T16:00:00.000Z",
-          "image": "https://cdn1.bloodyelbow.com/uploads/1/2026/12/Erkebulan-Toktar-1.png"
         }
       ]
     },
@@ -49,6 +49,12 @@
       "name": "MMA Fighting",
       "site": "https://www.mmafighting.com/",
       "items": [
+        {
+          "title": "PFL Lyon results: Taylor Lapilus melts Mitch McKee in 16 seconds to win title",
+          "link": "https://www.mmafighting.com/pfl/527174/pfl-lyon-results-taylor-lapilus-melts-mitch-mckee-in-16-seconds-to-win-title",
+          "date": "2026-12-19T21:49:05.000Z",
+          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/09/gettyimages-2277372805.jpg?quality=90&strip=all&crop=0,0,100,100"
+        },
         {
           "title": "Bafode Gassama faceplants Coby Bradford in 8 seconds for fastest knockout in PFL history",
           "link": "https://www.mmafighting.com/pfl/527154/bafode-gassama-faceplants-coby-bradford-in-8-seconds-for-fastest-knockout-in-pfl-history",
@@ -62,7 +68,7 @@
           "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/mckee-lapilus.jpg?quality=90&strip=all&crop=0,0,100,100"
         },
         {
-          "title": "LIVE! PFL Lyon Results: Lapilus vs. McKee",
+          "title": "PFL Lyon Results: Lapilus vs. McKee",
           "link": "https://www.mmafighting.com/pfl/527009/pfl-lyon-results-lapilus-vs-mckee",
           "date": "2026-12-19T16:02:00.000Z",
           "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/PFL_20261218_EL1_1299.jpg?quality=90&strip=all&crop=0,0,100,100"
@@ -78,12 +84,6 @@
           "link": "https://www.mmafighting.com/raf-wrestling/527023/raf-16-results-khamzat-vs-evans",
           "date": "2026-12-19T06:00:00.000Z",
           "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/05/gettyimages-2275227870.jpg?quality=90&strip=all&crop=0,0,100,100"
-        },
-        {
-          "title": "Chase DeMoor ekes out split decision over Andre Arlovski at Misfits Boxing",
-          "link": "https://www.mmafighting.com/boxing/527098/chase-demoor-ekes-out-split-decision-over-andre-arlovski-at-misfits-boxing",
-          "date": "2026-12-19T05:12:58.000Z",
-          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2025/12/gettyimages-2232908831.jpg?quality=90&strip=all&crop=0,0,100,100"
         }
       ]
     },
@@ -92,6 +92,12 @@
       "name": "Sherdog",
       "site": "https://www.sherdog.com/",
       "items": [
+        {
+          "title": "Taylor Lapilus destroys Mitchell McKee in 16 seconds to capture PFL bantamweight title",
+          "link": "https://www.sherdog.com/news/news/Taylor-Lapilus-destroys-Mitchell-McKee-in-16-seconds-to-capture-PFL-bantamweight-title-204068",
+          "date": "2026-12-19T20:12:10.000Z",
+          "image": "https://www1-cdn.sherdog.com/_images/headers/20261219095734_Screenshot_20261219_at_4_39_17PM.PNG"
+        },
         {
           "title": "PFL Lyon ‘Lapilus vs. McKee’ play-by-play, results & round scoring",
           "link": "https://www.sherdog.com/news/news/PFL-Lyon-Lapilus-vs-McKee-playbyplay-results-round-scoring-204067",
@@ -121,12 +127,6 @@
           "link": "https://www.sherdog.com/news/news/Jacqueline-Cavalcanti-says-MRI-shows-no-significant-arm-damage-after-UFC-335-204058",
           "date": "2026-12-18T01:02:32.000Z",
           "image": "https://www1-cdn.sherdog.com/_images/headers/20261218010232_caval.PNG"
-        },
-        {
-          "title": "Merab Dvalishvili rooting for Sean O’Malley in potential Petr Yan rematch",
-          "link": "https://www.sherdog.com/news/news/Merab-Dvalishvili-rooting-for-Sean-OMalley-in-potential-Petr-Yan-rematch-204057",
-          "date": "2026-12-18T00:40:43.000Z",
-          "image": "https://www1-cdn.sherdog.com/_images/headers/20261218124043_e.JPEG"
         }
       ]
     }
