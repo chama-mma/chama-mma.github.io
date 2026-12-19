@@ -1,11 +1,29 @@
 {
-  "generatedAt": "2026-12-19T07:17:14.739Z",
+  "generatedAt": "2026-12-19T13:27:37.785Z",
   "sources": [
     {
       "id": "bloodyelbow",
       "name": "Bloody Elbow",
       "site": "https://bloodyelbow.com/",
       "items": [
+        {
+          "title": "Fans mock ‘incredible turnout’ for GFL’s launch as founder encourages investors during debut event",
+          "link": "https://bloodyelbow.com/2026/12/19/fans-mock-incredible-turnout-for-gfls-launch-as-founder-encourages-investors-during-debut-event/",
+          "date": "2026-12-19T13:00:00.000Z",
+          "image": "https://cdn1.bloodyelbow.com/uploads/1/2026/12/GFL-1-scaled.jpg"
+        },
+        {
+          "title": "Tom Aspinall recently turned down grappling inquiry due to ongoing eye issues says Muhammad Mokaev",
+          "link": "https://bloodyelbow.com/2026/12/19/tom-aspinall-recently-turned-down-grappling-inquiry-due-to-ongoing-eye-issues-says-muhammad-mokaev/",
+          "date": "2026-12-19T12:00:00.000Z",
+          "image": "https://cdn1.bloodyelbow.com/uploads/1/2025/10/GettyImages-2243290701-scaled.jpg"
+        },
+        {
+          "title": "Spanish bodybuilder Andoni breaks down in tears after knocking opponent out cold in boxing fight",
+          "link": "https://bloodyelbow.com/2026/12/19/spanish-bodybuilder-andoni-breaks-down-in-tears-after-knocking-opponent-out-cold-in-boxing-fight/",
+          "date": "2026-12-19T08:35:36.000Z",
+          "image": "https://cdn1.bloodyelbow.com/uploads/1/2026/12/Andoni.png"
+        },
         {
           "title": "UFC legend Andrei Arlovski loses to Chase DeMoor in Misfits Boxing heavyweight title fight",
           "link": "https://bloodyelbow.com/2026/12/19/ufc-legend-andrei-arlovski-loses-to-chase-demoor-in-misfits-boxing-heavyweight-title-fight/",
@@ -23,24 +41,6 @@
           "link": "https://bloodyelbow.com/2026/12/18/beloved-journeyman-charles-felony-bennett-brutally-kod-in-misfits-boxing-title-fight-by-fox-the-g/",
           "date": "2026-12-19T03:34:43.000Z",
           "image": "https://cdn1.bloodyelbow.com/uploads/1/2026/12/Felony-Benett-KO.png"
-        },
-        {
-          "title": "Matt Riddle lands highlight reel KO in fighting return against fellow ex-WWE star over 13 years after UFC exit",
-          "link": "https://bloodyelbow.com/2026/12/18/matt-riddle-lands-highlight-reel-ko-in-fighting-return-against-fellow-ex-wwe-star-over-13-years-after-ufc-exit/",
-          "date": "2026-12-19T03:03:41.000Z",
-          "image": "https://cdn1.bloodyelbow.com/uploads/1/2026/12/Matt-Riddle-KO.png"
-        },
-        {
-          "title": "Chris Barnett overcomes 112lb weight difference to defeat Muay Thai fighter Blobtang in comical boxing return",
-          "link": "https://bloodyelbow.com/2026/12/18/chris-barnett-overcomes-112lb-weight-difference-to-defeat-muay-thai-fighter-blobtang-in-comical-boxing-return/",
-          "date": "2026-12-19T02:05:35.000Z",
-          "image": "https://cdn1.bloodyelbow.com/uploads/1/2026/12/Chris-Barnett.png"
-        },
-        {
-          "title": "Floyd Mayweather bets $1million on Jake Paul to lose boxing comeback after broken jaw",
-          "link": "https://bloodyelbow.com/2026/12/18/floyd-mayweather-bets-1million-on-jake-paul-to-lose-boxing-comeback-after-broken-jaw/",
-          "date": "2026-12-18T23:30:03.000Z",
-          "image": "https://cdn1.bloodyelbow.com/uploads/1/2025/03/GettyImages-1232730454-scaled.jpg"
         }
       ]
     },
@@ -49,6 +49,12 @@
       "name": "MMA Fighting",
       "site": "https://www.mmafighting.com/",
       "items": [
+        {
+          "title": "PFL Lyon Results: Lapilus vs. McKee",
+          "link": "https://www.mmafighting.com/pfl/527009/pfl-lyon-results-lapilus-vs-mckee",
+          "date": "2026-12-19T11:00:00.000Z",
+          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/PFL_20261218_EL1_1299.jpg?quality=90&strip=all&crop=0,0,100,100"
+        },
         {
           "title": "RAF 16 Results: Khamzat vs. Evans",
           "link": "https://www.mmafighting.com/raf-wrestling/527023/raf-16-results-khamzat-vs-evans",
@@ -78,12 +84,6 @@
           "link": "https://www.mmafighting.com/boxing/526906/misfits-boxing-results-demoor-vs-arlovski-new-blood",
           "date": "2026-12-19T03:18:26.000Z",
           "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/Screenshot-2026-12-17-at-9.44.49-PM.png?quality=90&strip=all&crop=0,0,100,100"
-        },
-        {
-          "title": "VIDEO: Matt Riddle scores brutal knockout in Misfits Boxing debut",
-          "link": "https://www.mmafighting.com/boxing/527063/video-matt-riddle-scores-brutal-knockout-in-misfits-boxing-debut",
-          "date": "2026-12-19T03:09:17.000Z",
-          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/Screenshot-2026-12-18-at-10.05.15-PM.png?quality=90&strip=all&crop=0,0,100,100"
         }
       ]
     },
