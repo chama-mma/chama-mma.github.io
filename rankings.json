@@ -24,7 +24,7 @@
    ]
   },
   {
-   "name": "Flyweight",
+   "name": "Poids mouche",
    "champion": "Joshua Van",
    "fighters": [
     "Manel Kape",
@@ -45,7 +45,7 @@
    ]
   },
   {
-   "name": "Bantamweight",
+   "name": "Poids coq",
    "champion": "Petr Yan",
    "fighters": [
     "Merab Dvalishvili",
@@ -66,7 +66,7 @@
    ]
   },
   {
-   "name": "Featherweight",
+   "name": "Poids plume",
    "champion": "Alexander Volkanovski",
    "fighters": [
     "Movsar Evloev",
@@ -87,7 +87,7 @@
    ]
   },
   {
-   "name": "Lightweight",
+   "name": "Poids légers",
    "champion": "Justin Gaethje",
    "fighters": [
     "Ilia Topuria",
@@ -108,7 +108,7 @@
    ]
   },
   {
-   "name": "Welterweight",
+   "name": "Poids mi-moyens",
    "champion": "Islam Makhachev",
    "fighters": [
     "Ian Machado Garry",
@@ -129,7 +129,7 @@
    ]
   },
   {
-   "name": "Middleweight",
+   "name": "Poids moyens",
    "champion": "Sean Strickland",
    "fighters": [
     "Khamzat Chimaev",
@@ -150,7 +150,7 @@
    ]
   },
   {
-   "name": "Light Heavyweight",
+   "name": "Poids mi-lourds",
    "champion": "Carlos Ulberg",
    "fighters": [
     "Magomed Ankalaev",
@@ -171,7 +171,7 @@
    ]
   },
   {
-   "name": "Heavyweight",
+   "name": "Poids lourds",
    "champion": "Ciryl Gane",
    "fighters": [
     "Tom Aspinall",
@@ -192,7 +192,7 @@
    ]
   },
   {
-   "name": "Women's Pound-for-PoundTop Rank",
+   "name": "Féminin - Livre pour livreTop Rank",
    "champion": "Kayla Harrison",
    "fighters": [
     "Kayla Harrison",
@@ -213,7 +213,7 @@
    ]
   },
   {
-   "name": "Women's Strawweight",
+   "name": "Poids paille féminins",
    "champion": "Mackenzie Dern",
    "fighters": [
     "Zhang Weili",
@@ -234,7 +234,7 @@
    ]
   },
   {
-   "name": "Women's Flyweight",
+   "name": "Poids mouche féminins",
    "champion": "Natalia Silva",
    "fighters": [
     "Valentina Shevchenko",
@@ -255,7 +255,7 @@
    ]
   },
   {
-   "name": "Women's Bantamweight",
+   "name": "Poids coq féminins",
    "champion": "Kayla Harrison",
    "fighters": [
     "Amanda Nunes",
