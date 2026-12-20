@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T09:37:53.988Z",
+  "generatedAt": "2026-12-20T15:29:50.991Z",
   "sources": [
     {
       "id": "bloodyelbow",
@@ -42,13 +42,38 @@
           "date": "2026-12-20T01:17:46.000Z",
           "image": "https://cdn1.bloodyelbow.com/uploads/1/2026/12/Aljamain-Sterling-RAF.png"
         }
-      ]
+      ],
+      "stale": true
     },
     {
       "id": "mmafighting",
       "name": "MMA Fighting",
       "site": "https://www.mmafighting.com/",
       "items": [
+        {
+          "title": "Video: Paddy Pimblett caught by armbar submission in gym tournament",
+          "link": "https://www.mmafighting.com/ufc/527211/video-paddy-pimblett-caught-by-armbar-submission-in-gym-tournament",
+          "date": "2026-12-20T15:00:00.000Z",
+          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/paddytap.jpg?quality=90&strip=all&crop=0,0,100,100"
+        },
+        {
+          "title": "Jake Paul reveals he was ‘hooked’ on pills after suffering broken jaw in Anthony Joshua fight",
+          "link": "https://www.mmafighting.com/boxing/527242/jake-paul-reveals-he-was-hooked-on-pills-after-suffering-broken-jaw-in-anthony-joshua-fight",
+          "date": "2026-12-20T14:00:00.000Z",
+          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2025/12/gettyimages-2252116991.jpg?quality=90&strip=all&crop=0,0,100,100"
+        },
+        {
+          "title": "Aljamain Sterling reveals extent of RAF 16 injury",
+          "link": "https://www.mmafighting.com/raf-wrestling/527303/aljamain-sterling-reveals-extent-of-raf-16-injury",
+          "date": "2026-12-20T13:49:17.000Z",
+          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/gettyimages-2273150377.jpg?quality=90&strip=all&crop=0,0,100,100"
+        },
+        {
+          "title": "Sean O’Malley reflects on RAF debut, throws out Dominick Cruz, T.J. Dillashaw as potential opponents",
+          "link": "https://www.mmafighting.com/raf-wrestling/527305/sean-omalley-reflects-on-raf-debut-throws-out-dominick-cruz-t-j-dillashaw-as-potential-opponents",
+          "date": "2026-12-20T13:00:00.000Z",
+          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/08/gettyimages-2280944098.jpg?quality=90&strip=all&crop=0,0,100,100"
+        },
         {
           "title": "Khamzat Chimaev rag dolls Rashad Evans in less than 1 minute, calls for Georges St-Pierre match",
           "link": "https://www.mmafighting.com/ufc/527283/khamzat-chimaev-rag-dolls-rashad-evans-in-less-than-1-minute-calls-for-georges-st-pierre-match",
@@ -60,30 +85,6 @@
           "link": "https://www.mmafighting.com/raf-wrestling/527192/raf-16-live-blog-khamzat-chimaev-vs-rashad-evans",
           "date": "2026-12-20T04:30:46.000Z",
           "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/56356.jpg?quality=90&strip=all&crop=0,0,100,100"
-        },
-        {
-          "title": "RAF 16 results: Bo Nickal dominates Yoel Romero in long awaited wrestling match",
-          "link": "https://www.mmafighting.com/ufc/527258/raf-16-results-bo-nickal-dominates-yoel-romero-in-long-awaited-wrestling-match",
-          "date": "2026-12-20T04:22:42.000Z",
-          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/IMG_6077.jpg?quality=90&strip=all&crop=0,0,100,100"
-        },
-        {
-          "title": "RAF 16 live blog: Bo Nickal vs. Yoel Romero",
-          "link": "https://www.mmafighting.com/raf-wrestling/527187/raf-16-live-blog-bo-nickal-vs-yoel-romero",
-          "date": "2026-12-20T04:20:02.000Z",
-          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/56358.jpg?quality=90&strip=all&crop=0,0,100,100"
-        },
-        {
-          "title": "RAF 16 results: Sean O’Malley pulls off last-second victory over Marlon Moraes in wrestling debut",
-          "link": "https://www.mmafighting.com/ufc/527245/raf-16-results-sean-omalley-pulls-off-last-second-victory-over-marlon-moraes-in-wrestling-debut",
-          "date": "2026-12-20T03:20:02.000Z",
-          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/IMG_6076.jpg?quality=90&strip=all&crop=0,0,100,100"
-        },
-        {
-          "title": "Aljamain Sterling suffers injury in RAF 16 opening match",
-          "link": "https://www.mmafighting.com/raf-wrestling/527222/aljamain-sterling-suffers-injury-in-raf-16-opening-match",
-          "date": "2026-12-20T02:31:52.000Z",
-          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/Screenshot-2026-12-19-at-8.22.21-PM.png?quality=90&strip=all&crop=0,0,100,100"
         }
       ]
     },
