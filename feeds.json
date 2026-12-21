@@ -1,11 +1,17 @@
 {
-  "generatedAt": "2026-12-20T22:59:11.411Z",
+  "generatedAt": "2026-12-21T01:54:56.127Z",
   "sources": [
     {
       "id": "bloodyelbow",
       "name": "Bloody Elbow",
       "site": "https://bloodyelbow.com/",
       "items": [
+        {
+          "title": "Merab Dvalishvili’s foe reveals he broke his fingers in one-sided loss as Kenzo Biyong shares update",
+          "link": "https://bloodyelbow.com/2026/12/20/merab-dvalishvilis-foe-reveals-he-broke-his-fingers-in-one-sided-loss-as-kenzo-biyong-shares-update/",
+          "date": "2026-12-21T00:00:00.000Z",
+          "image": "https://cdn1.bloodyelbow.com/uploads/1/2025/08/GettyImages-2222685639-scaled.jpg"
+        },
         {
           "title": "Beloved UFC veteran Brad Pickett suffers a loss in ‘battle’ ruleset when ending seven-year hiatus",
           "link": "https://bloodyelbow.com/2026/12/20/beloved-ufc-veteran-brad-pickett-suffers-a-loss-in-battle-ruleset-when-ending-seven-year-hiatus/",
@@ -35,12 +41,6 @@
           "link": "https://bloodyelbow.com/2026/12/20/sean-omalley-reveals-what-hunter-campbell-texted-him-regarding-raf-16-debut/",
           "date": "2026-12-20T16:00:00.000Z",
           "image": "https://cdn1.bloodyelbow.com/uploads/1/2026/05/GettyImages-2275222816-scaled.jpg"
-        },
-        {
-          "title": "Aljamain Sterling reveals suspected injury after brutal first round loss at RAF 16",
-          "link": "https://bloodyelbow.com/2026/12/20/aljamain-sterling-reveals-suspected-injury-after-brutal-first-round-loss-at-raf-16/",
-          "date": "2026-12-20T14:00:00.000Z",
-          "image": "https://cdn1.bloodyelbow.com/uploads/1/2025/06/GettyImages-1305742962-scaled.jpg"
         }
       ]
     },
@@ -49,6 +49,12 @@
       "name": "MMA Fighting",
       "site": "https://www.mmafighting.com/",
       "items": [
+        {
+          "title": "UFC 337: Strickland vs. Imavov 2 adds former strawweight champion to lineup",
+          "link": "https://www.mmafighting.com/ufc/527205/ufc-337-strickland-vs-imavov-2-adds-former-strawweight-champion-to-lineup",
+          "date": "2026-12-20T23:00:00.000Z",
+          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/gettyimages-2230516795.jpg?quality=90&strip=all&crop=0,0,100,100"
+        },
         {
           "title": "Anatoly Malykhin ekes out split decision win over Alexander Volkov at ACBJJ 24",
           "link": "https://www.mmafighting.com/latest-news/527354/anatoly-malykhin-ekes-out-split-decision-win-over-alexander-volkov-at-acbjj-24",
@@ -78,12 +84,6 @@
           "link": "https://www.mmafighting.com/ufc/527211/video-paddy-pimblett-caught-by-armbar-submission-in-gym-tournament",
           "date": "2026-12-20T15:00:00.000Z",
           "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/paddytap.jpg?quality=90&strip=all&crop=0,0,100,100"
-        },
-        {
-          "title": "Jake Paul reveals he was ‘hooked’ on pills after suffering broken jaw in Anthony Joshua fight",
-          "link": "https://www.mmafighting.com/boxing/527242/jake-paul-reveals-he-was-hooked-on-pills-after-suffering-broken-jaw-in-anthony-joshua-fight",
-          "date": "2026-12-20T14:00:00.000Z",
-          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2025/12/gettyimages-2252116991.jpg?quality=90&strip=all&crop=0,0,100,100"
         }
       ]
     },
@@ -92,6 +92,30 @@
       "name": "Sherdog",
       "site": "https://www.sherdog.com/",
       "items": [
+        {
+          "title": "Muhammad Mokaev raises gun allegation against Amir Albazi at ACBJJ 24",
+          "link": "https://www.sherdog.com/news/news/Muhammad-Mokaev-raises-gun-allegation-against-Amir-Albazi-at-ACBJJ-24-204081",
+          "date": "2026-12-21T01:47:15.000Z",
+          "image": "https://www1-cdn.sherdog.com/_images/headers/20261221014715_Untitled1.JPG"
+        },
+        {
+          "title": "Rizin boss Nobuyuki Sakakibara says ‘we won’t lose’ as UFC returns to Japan",
+          "link": "https://www.sherdog.com/news/news/Rizin-boss-Nobuyuki-Sakakibara-says-we-wont-lose-as-UFC-returns-to-Japan-204080",
+          "date": "2026-12-21T01:39:44.000Z",
+          "image": "https://www1-cdn.sherdog.com/_images/headers/20261221013944_3.JPEG"
+        },
+        {
+          "title": "Aljamain Sterling says MRI will clarify extent of suspected groin tear at RAF 16",
+          "link": "https://www.sherdog.com/news/news/Aljamain-Sterling-says-MRI-will-clarify-extent-of-suspected-groin-tear-at-RAF-16-204079",
+          "date": "2026-12-21T01:30:49.000Z",
+          "image": "https://www1-cdn.sherdog.com/_images/headers/20261221013049_Untitled1.JPG"
+        },
+        {
+          "title": "Rowdy Montgomery ends Lorawnt-T Nelson’s seven-fight streak at BKB 63",
+          "link": "https://www.sherdog.com/news/news/Rowdy-Montgomery-ends-LorawntT-Nelsons-sevenfight-streak-at-BKB-63-204078",
+          "date": "2026-12-21T01:20:14.000Z",
+          "image": "https://www1-cdn.sherdog.com/_images/headers/20261221012014_bkb.JPG"
+        },
         {
           "title": "Taylor Lapilus destroys Mitchell McKee in 16 seconds to capture PFL bantamweight title",
           "link": "https://www.sherdog.com/news/news/Taylor-Lapilus-destroys-Mitchell-McKee-in-16-seconds-to-capture-PFL-bantamweight-title-204068",
@@ -103,30 +127,6 @@
           "link": "https://www.sherdog.com/news/news/PFL-Lyon-Lapilus-vs-McKee-playbyplay-results-round-scoring-204067",
           "date": "2026-12-19T20:12:08.000Z",
           "image": "https://www1-cdn.sherdog.com/_images/headers/20261219014656_pfl_pbp.JPG"
-        },
-        {
-          "title": "PFL Lyon weigh-in results: Bantamweight title fight set",
-          "link": "https://www.sherdog.com/news/news/PFL-Lyon-weighin-results-Bantamweight-title-fight-set-204064",
-          "date": "2026-12-18T13:17:49.000Z",
-          "image": "https://www1-cdn.sherdog.com/_images/headers/20261218012447_Screenshot_20261218_at_8_24_32AM.PNG"
-        },
-        {
-          "title": "Khamzat Chimaev on Bo Nickal before Pyfer bout: ‘He’s not on my level’",
-          "link": "https://www.sherdog.com/news/news/Khamzat-Chimaev-on-Bo-Nickal-before-Pyfer-bout-Hes-not-on-my-level-204060",
-          "date": "2026-12-18T01:31:09.000Z",
-          "image": "https://www1-cdn.sherdog.com/_images/headers/20261218013109_Untitled3.PNG"
-        },
-        {
-          "title": "Petr Yan leads Merab Dvalishvili 2-1 as Merab pushes for a fourth fight",
-          "link": "https://www.sherdog.com/news/news/Petr-Yan-leads-Merab-Dvalishvili-21-as-Merab-pushes-for-a-fourth-fight-204059",
-          "date": "2026-12-18T01:22:35.000Z",
-          "image": "https://www1-cdn.sherdog.com/_images/headers/20261218012235_20251207062411_GettyImages2250454915.JPEG"
-        },
-        {
-          "title": "Jacqueline Cavalcanti says MRI shows no significant arm damage after UFC 335",
-          "link": "https://www.sherdog.com/news/news/Jacqueline-Cavalcanti-says-MRI-shows-no-significant-arm-damage-after-UFC-335-204058",
-          "date": "2026-12-18T01:02:32.000Z",
-          "image": "https://www1-cdn.sherdog.com/_images/headers/20261218010232_caval.PNG"
         }
       ]
     }
