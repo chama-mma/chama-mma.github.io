@@ -1,11 +1,17 @@
 {
-  "generatedAt": "2026-12-22T00:55:08.667Z",
+  "generatedAt": "2026-12-22T07:13:30.752Z",
   "sources": [
     {
       "id": "bloodyelbow",
       "name": "Bloody Elbow",
       "site": "https://bloodyelbow.com/",
       "items": [
+        {
+          "title": "Dana White reveals Fedor Emelianenko turned down massive eight-figure Brock Lesnar fight deal",
+          "link": "https://bloodyelbow.com/2026/12/21/dana-white-reveals-fedor-emelianenko-turned-down-massive-eight-figure-brock-lesnar-fight-deal/",
+          "date": "2026-12-22T02:30:00.000Z",
+          "image": "https://cdn1.bloodyelbow.com/uploads/1/2025/07/GettyImages-1246825422-scaled.jpg"
+        },
         {
           "title": "Deiveson Figueiredo announces unprecedented fifth meeting with Brandon Moreno at UFC BJJ 15",
           "link": "https://bloodyelbow.com/2026/12/21/deiveson-figueiredo-announces-unprecedented-fifth-meeting-with-brandon-moreno-at-ufc-bjj-15/",
@@ -35,12 +41,6 @@
           "link": "https://bloodyelbow.com/2026/12/21/islam-makhachev-says-hes-ready-to-make-his-raf-debut-despite-turning-down-ufc-336-title-defense/",
           "date": "2026-12-21T19:00:00.000Z",
           "image": "https://cdn1.bloodyelbow.com/uploads/1/2026/08/GettyImages-2290371675-scaled.jpg"
-        },
-        {
-          "title": "Jon Jones ‘honored and humbled’ by Georges St-Pierre’s perfect fighter praise",
-          "link": "https://bloodyelbow.com/2026/12/21/jon-jones-honored-and-humbled-by-georges-st-pierres-perfect-fighter-praise/",
-          "date": "2026-12-21T16:59:00.000Z",
-          "image": "https://cdn1.bloodyelbow.com/uploads/1/2025/05/GettyImages-1342191916-scaled.jpg"
         }
       ]
     },
@@ -93,40 +93,40 @@
       "site": "https://www.sherdog.com/",
       "items": [
         {
-          "title": "Dana White says Fedor Emelianenko turned down $40M to fight Brock Lesnar",
-          "link": "https://www.sherdog.com/news/news/Dana-White-says-Fedor-Emelianenko-turned-down-3640M-to-fight-Brock-Lesnar-204087",
-          "date": "2026-12-22T00:50:06.000Z",
-          "image": "https://www1-cdn.sherdog.com/_images/headers/20261222125006_dana.PNG"
+          "title": "Dana White open to Kayla Harrison, Amanda Nunes rematch at 145 pounds",
+          "link": "https://www.sherdog.com/news/news/Dana-White-open-to-Kayla-Harrison-Amanda-Nunes-rematch-at-145-pounds-204093",
+          "date": "2026-12-22T02:16:44.000Z",
+          "image": "https://www1-cdn.sherdog.com/_images/headers/20261222021644_Untitled3.JPG"
         },
         {
-          "title": "Paulo Costa’s proposed March return could be his last fight on UFC deal",
-          "link": "https://www.sherdog.com/news/news/Paulo-Costas-proposed-March-return-could-be-his-last-fight-on-UFC-deal-204086",
-          "date": "2026-12-22T00:40:37.000Z",
-          "image": "https://www1-cdn.sherdog.com/_images/headers/20261222124037_costa.JPG"
+          "title": "Deiveson Figueiredo says he’ll face Brandon Moreno at UFC BJJ on Jan. 21",
+          "link": "https://www.sherdog.com/news/news/Deiveson-Figueiredo-says-hell-face-Brandon-Moreno-at-UFC-BJJ-on-Jan-21-204092",
+          "date": "2026-12-22T01:51:50.000Z",
+          "image": "https://www1-cdn.sherdog.com/_images/headers/20261222015150_3.JPG"
         },
         {
-          "title": "Merab Dvalishvili says Sean O’Malley asked him for advice before RAF 16",
-          "link": "https://www.sherdog.com/news/news/Merab-Dvalishvili-says-Sean-OMalley-asked-him-for-advice-before-RAF-16-204084",
-          "date": "2026-12-21T02:18:33.000Z",
-          "image": "https://www1-cdn.sherdog.com/_images/headers/20261221021833_Untitled3.JPG"
+          "title": "Alejandra Lara addresses apparent arm injury after Ailin Perez match",
+          "link": "https://www.sherdog.com/news/news/Alejandra-Lara-addresses-apparent-arm-injury-after-Ailin-Perez-match-204091",
+          "date": "2026-12-22T01:38:10.000Z",
+          "image": "https://www1-cdn.sherdog.com/_images/headers/20261222013810_Untitled1.JPG"
         },
         {
-          "title": "Paulo Costa moves to end dispute after Fighting Nerds coach apologizes",
-          "link": "https://www.sherdog.com/news/news/Paulo-Costa-moves-to-end-dispute-after-Fighting-Nerds-coach-apologizes-204085",
-          "date": "2026-12-21T02:17:59.000Z",
-          "image": "https://www1-cdn.sherdog.com/_images/headers/20261221022759_5.JPEG"
+          "title": "Jan Blachowicz questions Jiri Prochazka’s rejection after Navajo Stirling losses",
+          "link": "https://www.sherdog.com/news/news/Jan-Blachowicz-questions-Jiri-Prochazkas-rejection-after-Navajo-Stirling-losses-204090",
+          "date": "2026-12-22T01:24:23.000Z",
+          "image": "https://www1-cdn.sherdog.com/_images/headers/20261222012423_2.JPEG"
         },
         {
-          "title": "Kevin Vallejos says Jean Silva doesn’t want to fight Diego Lopes again",
-          "link": "https://www.sherdog.com/news/news/Kevin-Vallejos-says-Jean-Silva-doesnt-want-to-fight-Diego-Lopes-again-204083",
-          "date": "2026-12-21T02:08:16.000Z",
-          "image": "https://www1-cdn.sherdog.com/_images/headers/20261221020816_4.JPEG"
+          "title": "Michal Oleksiejczuk questions UFC Cleveland billing below brother Cezary",
+          "link": "https://www.sherdog.com/news/news/Michal-Oleksiejczuk-questions-UFC-Cleveland-billing-below-brother-Cezary-204089",
+          "date": "2026-12-22T01:13:10.000Z",
+          "image": "https://www1-cdn.sherdog.com/_images/headers/20261222011310_1.JPEG"
         },
         {
-          "title": "Raul Rosas Jr. sees Sean O’Malley as a bigger draw than Petr Yan",
-          "link": "https://www.sherdog.com/news/news/Raul-Rosas-Jr-sees-Sean-OMalley-as-a-bigger-draw-than-Petr-Yan-204082",
-          "date": "2026-12-21T01:59:07.000Z",
-          "image": "https://www1-cdn.sherdog.com/_images/headers/20261221015907_3.JPG"
+          "title": "Jose Aldo eyes Hype FC bare-knuckle debut & says he must ask UFC first",
+          "link": "https://www.sherdog.com/news/news/Jose-Aldo-eyes-Hype-FC-bareknuckle-debut-says-he-must-ask-UFC-first-204088",
+          "date": "2026-12-22T01:02:51.000Z",
+          "image": "https://www1-cdn.sherdog.com/_images/headers/20261222010251_aldo.JPG"
         }
       ]
     }
