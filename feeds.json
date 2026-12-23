@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T20:56:12.252Z",
+  "generatedAt": "2026-12-23T00:58:31.944Z",
   "sources": [
     {
       "id": "bloodyelbow",
@@ -42,13 +42,32 @@
           "date": "2026-12-22T14:00:00.000Z",
           "image": "https://cdn1.bloodyelbow.com/uploads/1/2025/09/GettyImages-525673292-scaled.jpg"
         }
-      ]
+      ],
+      "stale": true
     },
     {
       "id": "mmafighting",
       "name": "MMA Fighting",
       "site": "https://www.mmafighting.com/",
       "items": [
+        {
+          "title": "Heavyweight finishers booked for ONE Fight Night 51 main event",
+          "link": "https://www.mmafighting.com/one/527568/heavyweight-finishers-booked-for-one-fight-night-51-main-event",
+          "date": "2026-12-23T00:00:00.000Z",
+          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/Godoy-3.jpg?quality=90&strip=all&crop=0,0,100,100"
+        },
+        {
+          "title": "Tommy McMillen takes on Tony Ferguson at RAF 17",
+          "link": "https://www.mmafighting.com/raf-wrestling/527612/tommy-mcmillen-takes-on-tony-ferguson-at-raf-17",
+          "date": "2026-12-22T22:00:00.000Z",
+          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/09/gettyimages-2294953075.jpg?quality=90&strip=all&crop=0,0,100,100"
+        },
+        {
+          "title": "Floyd Mayweather trolls Jake Paul over $1 million bet against him: ‘The IRS is breathing down my neck’",
+          "link": "https://www.mmafighting.com/boxing/527653/floyd-mayweather-trolls-jake-paul-over-1-million-bet-against-him-the-irs-is-breathing-down-my-neck",
+          "date": "2026-12-22T21:00:00.000Z",
+          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/gettyimages-2300153327.jpg?quality=90&strip=all&crop=0,0,100,100"
+        },
         {
           "title": "Conor McGregor shares new training footage as he prepares for comeback: ‘Relentless work’",
           "link": "https://www.mmafighting.com/ufc/527611/conor-mcgregor-shares-new-training-footage-as-he-prepares-for-comeback-relentless-work",
@@ -66,24 +85,6 @@
           "link": "https://www.mmafighting.com/boxing/527565/cedric-doumbe-gives-prediction-for-jake-paul-fight-come-to-see-the-end-of-jake",
           "date": "2026-12-22T18:00:00.000Z",
           "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/gettyimages-2311231381.jpg?quality=90&strip=all&crop=0,0,100,100"
-        },
-        {
-          "title": "Dana White: Fedor Emelianenko’s team ‘laughed’ at massive offer to fight Brock Lesnar in UFC",
-          "link": "https://www.mmafighting.com/ufc/527508/dana-white-fedor-emelianenkos-team-laughed-at-massive-offer-to-fight-brock-lesnar-in-ufc",
-          "date": "2026-12-22T16:00:00.000Z",
-          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/gettyimages-1246809035.jpg?quality=90&strip=all&crop=0,0,100,100"
-        },
-        {
-          "title": "Matt Brown disagrees with Dana White on Conor McGregor’s future based on 1 key factor",
-          "link": "https://www.mmafighting.com/ufc/527489/matt-brown-disagrees-with-dana-white-on-conor-mcgregors-future-based-on-1-key-factor",
-          "date": "2026-12-22T14:00:00.000Z",
-          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/07/gettyimages-2285711041.jpg?quality=90&strip=all&crop=0,0,100,100"
-        },
-        {
-          "title": "Morning Report | Paddy Pimblett: ‘No one knew who the f*ck’ Ilia Topuria was before feud",
-          "link": "https://www.mmafighting.com/ufc/527378/morning-report-paddy-pimblett-no-one-knew-who-the-fck-ilia-topuria-was-before-feud",
-          "date": "2026-12-22T13:00:00.000Z",
-          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2025/08/gettyimages-2222690857.jpg?quality=90&strip=all&crop=0,0,100,100"
         }
       ]
     },
@@ -92,6 +93,18 @@
       "name": "Sherdog",
       "site": "https://www.sherdog.com/",
       "items": [
+        {
+          "title": "Report: Sharabutdin Magomedov to grapple Gegard Mousasi at Hype FC",
+          "link": "https://www.sherdog.com/news/news/Report-Sharabutdin-Magomedov-to-grapple-Gegard-Mousasi-at-Hype-FC-204097",
+          "date": "2026-12-23T00:18:17.000Z",
+          "image": "https://www1-cdn.sherdog.com/_images/headers/20261223121817_shara_bullet.JPG"
+        },
+        {
+          "title": "Dricus Du Plessis critiques Islam Makhachev’s control against Della Maddalena",
+          "link": "https://www.sherdog.com/news/news/Dricus-Du-Plessis-critiques-Islam-Makhachevs-control-against-Della-Maddalena-204096",
+          "date": "2026-12-23T00:07:47.000Z",
+          "image": "https://www1-cdn.sherdog.com/_images/headers/20261223120748_Untitled3.JPG"
+        },
         {
           "title": "Dana White open to Kayla Harrison, Amanda Nunes rematch at 145 pounds",
           "link": "https://www.sherdog.com/news/news/Dana-White-open-to-Kayla-Harrison-Amanda-Nunes-rematch-at-145-pounds-204093",
@@ -115,18 +128,6 @@
           "link": "https://www.sherdog.com/news/news/Jan-Blachowicz-questions-Jiri-Prochazkas-rejection-after-Navajo-Stirling-losses-204090",
           "date": "2026-12-22T01:24:23.000Z",
           "image": "https://www1-cdn.sherdog.com/_images/headers/20261222012423_2.JPEG"
-        },
-        {
-          "title": "Michal Oleksiejczuk questions UFC Cleveland billing below brother Cezary",
-          "link": "https://www.sherdog.com/news/news/Michal-Oleksiejczuk-questions-UFC-Cleveland-billing-below-brother-Cezary-204089",
-          "date": "2026-12-22T01:13:10.000Z",
-          "image": "https://www1-cdn.sherdog.com/_images/headers/20261222011310_1.JPEG"
-        },
-        {
-          "title": "Jose Aldo eyes Hype FC bare-knuckle debut & says he must ask UFC first",
-          "link": "https://www.sherdog.com/news/news/Jose-Aldo-eyes-Hype-FC-bareknuckle-debut-says-he-must-ask-UFC-first-204088",
-          "date": "2026-12-22T01:02:51.000Z",
-          "image": "https://www1-cdn.sherdog.com/_images/headers/20261222010251_aldo.JPG"
         }
       ]
     }
