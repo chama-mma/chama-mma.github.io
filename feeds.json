@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T06:56:36.789Z",
+  "generatedAt": "2026-12-24T14:38:09.369Z",
   "sources": [
     {
       "id": "bloodyelbow",
@@ -42,7 +42,8 @@
           "date": "2026-12-23T20:11:40.000Z",
           "image": "https://cdn1.bloodyelbow.com/uploads/1/2026/05/GettyImages-2275393607-scaled.jpg"
         }
-      ]
+      ],
+      "stale": true
     },
     {
       "id": "mmafighting",
@@ -50,16 +51,28 @@
       "site": "https://www.mmafighting.com/",
       "items": [
         {
+          "title": "Joe Rogan responds to criticism for not calling out Josh Hokit after Michelle Obama comments: ‘What the f*ck am I going to say?’",
+          "link": "https://www.mmafighting.com/ufc/527832/joe-rogan-responds-to-criticism-for-not-calling-out-josh-hokit-after-michelle-obama-comments-what-the-fck-am-i-going-to-say",
+          "date": "2026-12-24T14:00:00.000Z",
+          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/04/gettyimages-2258017161.jpg?quality=90&strip=all&crop=0,0,100,100"
+        },
+        {
+          "title": "Paul vs. Doumbe Results: LIVE updates of the undercard and main event",
+          "link": "https://www.mmafighting.com/boxing/527791/paul-vs-doumbe-results-live-updates-of-the-undercard-and-main-event-boxing",
+          "date": "2026-12-24T12:29:00.000Z",
+          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/gettyimages-2311387920.jpg?quality=90&strip=all&crop=0,0,100,100"
+        },
+        {
+          "title": "Jake Paul vs. Cedric Doumbe live stream online",
+          "link": "https://www.mmafighting.com/boxing/527814/jake-paul-vs-cedric-doumbe-live-stream-online",
+          "date": "2026-12-24T08:00:00.000Z",
+          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/gettyimages-2310605256.jpg?quality=90&strip=all&crop=0,0,100,100"
+        },
+        {
           "title": "Jake Paul vs. Cedric Doumbe: Live round-by-round updates",
           "link": "https://www.mmafighting.com/boxing/527805/jake-paul-vs-cedric-doumbe-live-round-by-round-updates-boxing",
           "date": "2026-12-24T05:30:00.000Z",
           "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/gettyimages-2311386789.jpg?quality=90&strip=all&crop=0,0,100,100"
-        },
-        {
-          "title": "Paul vs. Doumbe Results: Live updates of the undercard and main event",
-          "link": "https://www.mmafighting.com/boxing/527791/paul-vs-doumbe-results-live-updates-of-the-undercard-and-main-event-boxing",
-          "date": "2026-12-24T05:00:00.000Z",
-          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/gettyimages-2311387920.jpg?quality=90&strip=all&crop=0,0,100,100"
         },
         {
           "title": "MVP MMA champion Taylor Lapilus wonders if Jake Paul’s jaw has recovered enough to eat a punch from Cedric Doumbe",
@@ -72,18 +85,6 @@
           "link": "https://www.mmafighting.com/boxing/527659/ryan-garcia-beefs-with-bill-haney-trashes-devin-haney-your-son-is-easy-work",
           "date": "2026-12-23T22:00:00.000Z",
           "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/gettyimages-2149470796.jpg?quality=90&strip=all&crop=0,0,100,100"
-        },
-        {
-          "title": "Sean Strickland says he ‘can’t muster the f***s to give’ ahead of UFC 337 title defense",
-          "link": "https://www.mmafighting.com/ufc/527824/sean-strickland-says-he-cant-muster-the-fs-to-give-ahead-of-ufc-337-title-defense",
-          "date": "2026-12-23T21:00:00.000Z",
-          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/gettyimages-2275399762.jpg?quality=90&strip=all&crop=0,0,100,100"
-        },
-        {
-          "title": "Ex-UFC signee Ahmad Hassanzada convicted on child sexual assault charges in California",
-          "link": "https://www.mmafighting.com/ufc/527781/ex-ufc-signee-ahmad-hassanzada-convicted-on-child-sexual-assault-charges-in-california",
-          "date": "2026-12-23T20:00:00.000Z",
-          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/gettyimages-2172717610.jpg?quality=90&strip=all&crop=0,0,100,100"
         }
       ]
     },
