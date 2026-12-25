@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T19:59:57.705Z",
+  "generatedAt": "2026-12-25T23:49:25.982Z",
   "sources": [
     {
       "id": "bloodyelbow",
@@ -42,13 +42,32 @@
           "date": "2026-12-25T01:00:00.000Z",
           "image": "https://cdn1.bloodyelbow.com/uploads/1/2026/12/GettyImages-2310719408-scaled.jpg"
         }
-      ]
+      ],
+      "stale": true
     },
     {
       "id": "mmafighting",
       "name": "MMA Fighting",
       "site": "https://www.mmafighting.com/",
       "items": [
+        {
+          "title": "Georges St-Pierre, MMA community celebrate holiday season",
+          "link": "https://www.mmafighting.com/ufc/528227/georges-st-pierre-mma-community-celebrate-holiday-season",
+          "date": "2026-12-25T23:00:00.000Z",
+          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/HaWdGaxWwAAtNGj.jpeg?quality=90&strip=all&crop=0,0,100,100"
+        },
+        {
+          "title": "KSI claims Jake Paul fight already signed, calls knockout loss a reality check: ‘You are not going to be a world champion’",
+          "link": "https://www.mmafighting.com/boxing/528231/ksi-claims-jake-paul-fight-already-signed-calls-knockout-loss-a-reality-check-you-are-not-going-to-be-a-world-champion",
+          "date": "2026-12-25T21:00:00.000Z",
+          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/20261225_024322_Jake-Paul-vs-Cedric-Doumbe_42.jpg?quality=90&strip=all&crop=0,0,100,100"
+        },
+        {
+          "title": "ALF League results: Khamzat Chimaev shuts out savvy Michael Page in main event",
+          "link": "https://www.mmafighting.com/ufc/528317/alf-league-results-khamzat-chimaev-shuts-out-savvy-michael-page-in-main-event",
+          "date": "2026-12-25T20:14:14.000Z",
+          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/Screenshot-2026-12-25-at-3.08.25-PM.png?quality=90&strip=all&crop=0,0,100,100"
+        },
         {
           "title": "Dustin Poirier details how he beat ‘God’s gift’ Conor McGregor in rematch, DM drama with wife",
           "link": "https://www.mmafighting.com/ufc/527845/dustin-poirier-details-how-he-beat-gods-gift-conor-mcgregor-in-rematch-dm-drama-with-wife",
@@ -66,24 +85,6 @@
           "link": "https://www.mmafighting.com/ufc/527863/the-battle-for-christmas-part-3-who-is-the-greatest-christmas-elf",
           "date": "2026-12-25T17:00:00.000Z",
           "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/elf-tournament.jpg?quality=90&strip=all&crop=0,0,100,100"
-        },
-        {
-          "title": "Jake Paul releases defiant statement after 2nd straight knockout loss: ‘I didn’t come this far to let one night define me’",
-          "link": "https://www.mmafighting.com/boxing/528244/jake-paul-releases-defiant-statement-after-2nd-straight-knockout-loss-i-didnt-come-this-far-to-let-one-night-define-me",
-          "date": "2026-12-25T15:36:27.000Z",
-          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/12242026_MF_PAUL-vs-DOUMBE-6.jpg?quality=90&strip=all&crop=0,0,100,100"
-        },
-        {
-          "title": "Jake Paul promoter slams KSI for ‘bullsh*t’ antics after near brawl in ring after knockout loss",
-          "link": "https://www.mmafighting.com/boxing/528181/jake-paul-promoter-slams-ksi-for-bullsht-antics-after-near-brawl-in-ring-after-knockout-loss",
-          "date": "2026-12-25T15:00:00.000Z",
-          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/gettyimages-2310718430.jpg?quality=90&strip=all&crop=0,0,100,100"
-        },
-        {
-          "title": "MMA Fighting’s 2026 Knockout of the Year: Alexa Grasso vs. Maycee Barber",
-          "link": "https://www.mmafighting.com/ufc/527514/mma-fightings-2026-knockout-of-the-year-alexa-grasso-vs-maycee-barber",
-          "date": "2026-12-25T14:00:00.000Z",
-          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/gettyimages-2268892112.jpg?quality=90&strip=all&crop=0,0,100,100"
         }
       ]
     },
