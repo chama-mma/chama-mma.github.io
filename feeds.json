@@ -1,11 +1,23 @@
 {
-  "generatedAt": "2026-12-25T14:27:44.470Z",
+  "generatedAt": "2026-12-25T19:59:57.705Z",
   "sources": [
     {
       "id": "bloodyelbow",
       "name": "Bloody Elbow",
       "site": "https://bloodyelbow.com/",
       "items": [
+        {
+          "title": "Artem Lobov taps out in return to competition against UFC veteran Guram Kutateladze at ALF League",
+          "link": "https://bloodyelbow.com/2026/12/25/artem-lobov-taps-out-in-return-to-competition-against-ufc-veteran-guram-kutateladze-at-alf-league/",
+          "date": "2026-12-25T18:27:15.000Z",
+          "image": "https://cdn1.bloodyelbow.com/uploads/1/2026/12/IMG_8465-scaled.jpeg"
+        },
+        {
+          "title": "Ex-UFC star Michel Pereira loses again as he storms off after Abubakar Vagaev match in ALF League",
+          "link": "https://bloodyelbow.com/2026/12/25/michel-pereira-loses-again-as-he-storms-off-after-abubakar-vagaev-match-in-alf-league/",
+          "date": "2026-12-25T17:56:28.000Z",
+          "image": "https://cdn1.bloodyelbow.com/uploads/1/2026/12/Screenshot-2026-12-25-at-17.45.19.png"
+        },
         {
           "title": "Meet Bear Fiorda: The fighter on a mission to make MMA free for everyone",
           "link": "https://bloodyelbow.com/2026/12/25/meet-bear-fiorda-the-fighter-on-a-mission-to-make-mma-free-for-everyone/",
@@ -29,18 +41,6 @@
           "link": "https://bloodyelbow.com/2026/12/24/cedric-doumbe-criticizes-jake-paul-over-very-weird-post-fight-stunt-with-ksi/",
           "date": "2026-12-25T01:00:00.000Z",
           "image": "https://cdn1.bloodyelbow.com/uploads/1/2026/12/GettyImages-2310719408-scaled.jpg"
-        },
-        {
-          "title": "Floyd Mayweather in line for $3 million payout after Jake Paul knockout loss",
-          "link": "https://bloodyelbow.com/2026/12/24/floyd-mayweather-in-line-for-3-million-payout-after-jake-paul-knockout-loss/",
-          "date": "2026-12-24T23:35:25.000Z",
-          "image": "https://cdn1.bloodyelbow.com/uploads/1/2026/07/GettyImages-2275074117-scaled.jpg"
-        },
-        {
-          "title": "Jake Paul makes retirement U-turn after knockout loss to Cedric Doumbe",
-          "link": "https://bloodyelbow.com/2026/12/24/jake-paul-makes-retirement-u-turn-after-knockout-loss-to-cedric-doumbe/",
-          "date": "2026-12-24T23:15:22.000Z",
-          "image": "https://cdn1.bloodyelbow.com/uploads/1/2026/12/GettyImages-2310718053-scaled.jpg"
         }
       ]
     },
@@ -50,40 +50,40 @@
       "site": "https://www.mmafighting.com/",
       "items": [
         {
+          "title": "Dustin Poirier details how he beat ‘God’s gift’ Conor McGregor in rematch, DM drama with wife",
+          "link": "https://www.mmafighting.com/ufc/527845/dustin-poirier-details-how-he-beat-gods-gift-conor-mcgregor-in-rematch-dm-drama-with-wife",
+          "date": "2026-12-25T19:00:00.000Z",
+          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/gettyimages-1298056897.jpg?quality=90&strip=all&crop=0,0,100,100"
+        },
+        {
+          "title": "ALF League Results: Khamzat vs. MVP",
+          "link": "https://www.mmafighting.com/ufc/528219/live-alf-league-results-khamzat-vs-mvp",
+          "date": "2026-12-25T18:14:54.000Z",
+          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/05/gettyimages-2275390568.jpg?quality=90&strip=all&crop=0,0,100,100"
+        },
+        {
+          "title": "The Battle for Christmas Part 3: Who is the greatest Christmas elf?",
+          "link": "https://www.mmafighting.com/ufc/527863/the-battle-for-christmas-part-3-who-is-the-greatest-christmas-elf",
+          "date": "2026-12-25T17:00:00.000Z",
+          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/elf-tournament.jpg?quality=90&strip=all&crop=0,0,100,100"
+        },
+        {
+          "title": "Jake Paul releases defiant statement after 2nd straight knockout loss: ‘I didn’t come this far to let one night define me’",
+          "link": "https://www.mmafighting.com/boxing/528244/jake-paul-releases-defiant-statement-after-2nd-straight-knockout-loss-i-didnt-come-this-far-to-let-one-night-define-me",
+          "date": "2026-12-25T15:36:27.000Z",
+          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/12242026_MF_PAUL-vs-DOUMBE-6.jpg?quality=90&strip=all&crop=0,0,100,100"
+        },
+        {
+          "title": "Jake Paul promoter slams KSI for ‘bullsh*t’ antics after near brawl in ring after knockout loss",
+          "link": "https://www.mmafighting.com/boxing/528181/jake-paul-promoter-slams-ksi-for-bullsht-antics-after-near-brawl-in-ring-after-knockout-loss",
+          "date": "2026-12-25T15:00:00.000Z",
+          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/gettyimages-2310718430.jpg?quality=90&strip=all&crop=0,0,100,100"
+        },
+        {
           "title": "MMA Fighting’s 2026 Knockout of the Year: Alexa Grasso vs. Maycee Barber",
           "link": "https://www.mmafighting.com/ufc/527514/mma-fightings-2026-knockout-of-the-year-alexa-grasso-vs-maycee-barber",
           "date": "2026-12-25T14:00:00.000Z",
           "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/gettyimages-2268892112.jpg?quality=90&strip=all&crop=0,0,100,100"
-        },
-        {
-          "title": "‘I feel very good to knock my boss out’: Cedric Doumbe reacts to brutal knockout win over Jake Paul",
-          "link": "https://www.mmafighting.com/boxing/528198/i-feel-very-good-to-knock-my-boss-out-cedric-doumbe-reacts-to-brutal-knockout-win-over-jake-paul",
-          "date": "2026-12-25T01:30:00.000Z",
-          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/gettyimages-2310718173.jpg?quality=90&strip=all&crop=0,0,100,100"
-        },
-        {
-          "title": "Jake Paul releases hilarious first statement after crushing knockout loss to Cedric Doumbe",
-          "link": "https://www.mmafighting.com/boxing/528193/jake-paul-releases-hilarious-first-statement-after-crushing-knockout-loss-to-cedric-doumbe",
-          "date": "2026-12-25T00:34:26.000Z",
-          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/gettyimages-2310718130.jpg?quality=90&strip=all&crop=0,0,100,100"
-        },
-        {
-          "title": "Reaction: Cedric Doumbe viciously knocks out Jake Paul in Dubai",
-          "link": "https://www.mmafighting.com/boxing/528184/reaction-cedric-doumbe-viciously-knocks-out-jake-paul-in-dubai",
-          "date": "2026-12-25T00:15:20.000Z",
-          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/gettyimages-2310719657.jpg?quality=90&strip=all&crop=0,0,100,100"
-        },
-        {
-          "title": "‘Time to hang them up’: Pros rip Jake Paul after he’s brutally knocked out by Cedric Doumbe",
-          "link": "https://www.mmafighting.com/boxing/528137/time-to-hang-them-up-pros-rip-jake-paul-after-hes-brutally-knocked-out-by-cedric-doumbe",
-          "date": "2026-12-24T23:16:57.000Z",
-          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/gettyimages-2310719262.jpg?quality=90&strip=all&crop=0,0,100,100"
-        },
-        {
-          "title": "Cedric Doumbe destroys Jake Paul with devastating 6th-round knockout; Paul nearly brawls with KSI after fight",
-          "link": "https://www.mmafighting.com/boxing/528060/cedric-doumbe-destroys-jake-paul-with-devastating-6th-round-knockout-paul-nearly-brawls-with-ksi-after-fight",
-          "date": "2026-12-24T23:05:23.000Z",
-          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/gettyimages-2310718213.jpg?quality=90&strip=all&crop=0,0,100,100"
         }
       ]
     },
