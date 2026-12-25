@@ -1,11 +1,17 @@
 {
-  "generatedAt": "2026-12-25T00:29:24.544Z",
+  "generatedAt": "2026-12-25T06:48:12.814Z",
   "sources": [
     {
       "id": "bloodyelbow",
       "name": "Bloody Elbow",
       "site": "https://bloodyelbow.com/",
       "items": [
+        {
+          "title": "Cedric Doumbe criticizes Jake Paul over ‘very weird’ post-fight stunt with KSI",
+          "link": "https://bloodyelbow.com/2026/12/24/cedric-doumbe-criticizes-jake-paul-over-very-weird-post-fight-stunt-with-ksi/",
+          "date": "2026-12-25T01:00:00.000Z",
+          "image": "https://cdn1.bloodyelbow.com/uploads/1/2026/12/GettyImages-2310719408-scaled.jpg"
+        },
         {
           "title": "Floyd Mayweather in line for $3 million payout after Jake Paul knockout loss",
           "link": "https://bloodyelbow.com/2026/12/24/floyd-mayweather-in-line-for-3-million-payout-after-jake-paul-knockout-loss/",
@@ -35,12 +41,6 @@
           "link": "https://bloodyelbow.com/2026/12/24/chantelle-cameron-vs-mikaela-mayer-2-result-british-boxer-retains-titles-in-rematch/",
           "date": "2026-12-24T22:00:50.000Z",
           "image": "https://cdn1.bloodyelbow.com/uploads/1/2026/12/GettyImages-2311569890-scaled.jpg"
-        },
-        {
-          "title": "Alistair Overeem vs Errol Zimmerman fight result: Kickboxing legend scores vicious KO in boxing debut",
-          "link": "https://bloodyelbow.com/2026/12/24/alistair-overeem-vs-errol-zimmerman-fight-result-kickboxing-legend-scores-vicious-ko-in-boxing-debut/",
-          "date": "2026-12-24T20:55:42.000Z",
-          "image": "https://cdn1.bloodyelbow.com/uploads/1/2026/12/GettyImages-2311566011-scaled.jpg"
         }
       ]
     },
@@ -49,6 +49,18 @@
       "name": "MMA Fighting",
       "site": "https://www.mmafighting.com/",
       "items": [
+        {
+          "title": "‘I feel very good to knock my boss out’: Cedric Doumbe reacts to brutal knockout win over Jake Paul",
+          "link": "https://www.mmafighting.com/boxing/528198/i-feel-very-good-to-knock-my-boss-out-cedric-doumbe-reacts-to-brutal-knockout-win-over-jake-paul",
+          "date": "2026-12-25T01:30:00.000Z",
+          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/gettyimages-2310718173.jpg?quality=90&strip=all&crop=0,0,100,100"
+        },
+        {
+          "title": "Jake Paul releases hilarious first statement after crushing knockout loss to Cedric Doumbe",
+          "link": "https://www.mmafighting.com/boxing/528193/jake-paul-releases-hilarious-first-statement-after-crushing-knockout-loss-to-cedric-doumbe",
+          "date": "2026-12-25T00:34:26.000Z",
+          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/gettyimages-2310718130.jpg?quality=90&strip=all&crop=0,0,100,100"
+        },
         {
           "title": "Reaction: Cedric Doumbe viciously knocks out Jake Paul in Dubai",
           "link": "https://www.mmafighting.com/boxing/528184/reaction-cedric-doumbe-viciously-knocks-out-jake-paul-in-dubai",
@@ -72,18 +84,6 @@
           "link": "https://www.mmafighting.com/boxing/528030/jake-paul-vs-cedric-doumbe-full-fight-video-highlights-boxing",
           "date": "2026-12-24T22:47:00.000Z",
           "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/gettyimages-2310718079.jpg?quality=90&strip=all&crop=0,0,100,100"
-        },
-        {
-          "title": "Paul vs. Doumbe results: Chantelle Cameron outlands Mikaela Mayer to win rematch in co-main event",
-          "link": "https://www.mmafighting.com/boxing/528023/paul-vs-doumbe-results-chantelle-cameron-outlands-mikaela-mayer-to-win-rematch-in-co-main-event",
-          "date": "2026-12-24T22:00:59.000Z",
-          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/gettyimages-2310718341.jpg?quality=90&strip=all&crop=0,0,100,100"
-        },
-        {
-          "title": "Paul vs. Doumbe Results: Live updates of the undercard and main event",
-          "link": "https://www.mmafighting.com/boxing/527791/paul-vs-doumbe-results-live-updates-of-the-undercard-and-main-event-boxing",
-          "date": "2026-12-24T21:56:13.000Z",
-          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/gettyimages-2311387920.jpg?quality=90&strip=all&crop=0,0,100,100"
         }
       ]
     },
