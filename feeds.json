@@ -1,11 +1,35 @@
 {
-  "generatedAt": "2026-12-25T23:49:25.982Z",
+  "generatedAt": "2026-12-26T04:01:47.441Z",
   "sources": [
     {
       "id": "bloodyelbow",
       "name": "Bloody Elbow",
       "site": "https://bloodyelbow.com/",
       "items": [
+        {
+          "title": "Paddy Pimblett’s invention tops our list of the five best UFC submissions of 2026",
+          "link": "https://bloodyelbow.com/2026/12/25/paddy-pimbletts-invention-tops-our-list-of-the-five-best-ufc-submissions-of-2026/",
+          "date": "2026-12-26T04:00:00.000Z",
+          "image": "https://cdn1.bloodyelbow.com/uploads/1/2026/07/GettyImages-2285709232-1-scaled.jpg"
+        },
+        {
+          "title": "Khabib returns, UFC axes a division and Jon Jones fights: Bloody Elbow staff predict 2027",
+          "link": "https://bloodyelbow.com/2026/12/25/khabib-returns-ufc-axes-a-division-and-jon-jones-fights-bloody-elbow-staff-predict-2027/",
+          "date": "2026-12-26T01:00:00.000Z",
+          "image": "https://cdn1.bloodyelbow.com/uploads/1/2026/12/Bold-Predictions-2027.png"
+        },
+        {
+          "title": "Ranking the five best UFC knockouts of 2026",
+          "link": "https://bloodyelbow.com/2026/12/25/ranking-the-five-best-ufc-knockouts-of-2026/",
+          "date": "2026-12-25T22:00:00.000Z",
+          "image": "https://cdn1.bloodyelbow.com/uploads/1/2026/09/GettyImages-2296152723-scaled.jpg"
+        },
+        {
+          "title": "Khamzat Chimaev pushes Michael ‘Venom’ Page off stage as he’s taken the distance in ALF League grappling match",
+          "link": "https://bloodyelbow.com/2026/12/25/khamzat-chimaev-pushes-michael-venom-page-off-stage-as-hes-taken-the-distance-in-alf-league-grappling-match/",
+          "date": "2026-12-25T20:40:00.000Z",
+          "image": "https://cdn1.bloodyelbow.com/uploads/1/2026/12/Screenshot-2026-12-25-at-20.29.40.png"
+        },
         {
           "title": "Artem Lobov taps out in return to competition against UFC veteran Guram Kutateladze at ALF League",
           "link": "https://bloodyelbow.com/2026/12/25/artem-lobov-taps-out-in-return-to-competition-against-ufc-veteran-guram-kutateladze-at-alf-league/",
@@ -17,33 +41,8 @@
           "link": "https://bloodyelbow.com/2026/12/25/michel-pereira-loses-again-as-he-storms-off-after-abubakar-vagaev-match-in-alf-league/",
           "date": "2026-12-25T17:56:28.000Z",
           "image": "https://cdn1.bloodyelbow.com/uploads/1/2026/12/Screenshot-2026-12-25-at-17.45.19.png"
-        },
-        {
-          "title": "Meet Bear Fiorda: The fighter on a mission to make MMA free for everyone",
-          "link": "https://bloodyelbow.com/2026/12/25/meet-bear-fiorda-the-fighter-on-a-mission-to-make-mma-free-for-everyone/",
-          "date": "2026-12-25T12:00:00.000Z",
-          "image": "https://cdn1.bloodyelbow.com/uploads/1/2026/12/beat-fiorda-1798030654771.jpg"
-        },
-        {
-          "title": "Top 5 UFC fights of 2026 ranked as Ilia Topuria vs. Justin Gaethje takes No. 1 spot",
-          "link": "https://bloodyelbow.com/2026/12/25/top-5-ufc-fights-of-2026-ranked-as-ilia-topuria-vs-justin-gaethje-takes-no-1-spot/",
-          "date": "2026-12-25T10:00:00.000Z",
-          "image": "https://cdn1.bloodyelbow.com/uploads/1/2026/08/GettyImages-2281638105-scaled.jpg"
-        },
-        {
-          "title": "Jake Paul trolled by fiancee Jutta Leerdam in hospital video after Cedric Doumbe KO",
-          "link": "https://bloodyelbow.com/2026/12/25/jake-paul-trolled-by-fiancee-jutta-leerdam-in-hospital-video-after-cedric-doumbe-ko/",
-          "date": "2026-12-25T07:00:58.000Z",
-          "image": "https://cdn1.bloodyelbow.com/uploads/1/2026/12/Jutta-Leerdam-Jake-Paul.png"
-        },
-        {
-          "title": "Cedric Doumbe criticizes Jake Paul over ‘very weird’ post-fight stunt with KSI",
-          "link": "https://bloodyelbow.com/2026/12/24/cedric-doumbe-criticizes-jake-paul-over-very-weird-post-fight-stunt-with-ksi/",
-          "date": "2026-12-25T01:00:00.000Z",
-          "image": "https://cdn1.bloodyelbow.com/uploads/1/2026/12/GettyImages-2310719408-scaled.jpg"
         }
-      ],
-      "stale": true
+      ]
     },
     {
       "id": "mmafighting",
