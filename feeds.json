@@ -1,11 +1,29 @@
 {
-  "generatedAt": "2026-12-27T13:46:24.894Z",
+  "generatedAt": "2026-12-27T18:40:04.740Z",
   "sources": [
     {
       "id": "bloodyelbow",
       "name": "Bloody Elbow",
       "site": "https://bloodyelbow.com/",
       "items": [
+        {
+          "title": "Paddy Pimblett makes his UFC lightweight GOAT pick between Islam Makhachev and Khabib Nurmagomedov",
+          "link": "https://bloodyelbow.com/2026/12/27/paddy-pimblett-makes-his-ufc-lightweight-goat-pick-between-islam-makhachev-and-khabib-nurmagomedov/",
+          "date": "2026-12-27T18:00:00.000Z",
+          "image": "https://cdn1.bloodyelbow.com/uploads/1/2026/07/GettyImages-2285713563-scaled.jpg"
+        },
+        {
+          "title": "UFC fans unhappy as Curtis Blaydes’ next fight is announced against unranked heavyweight",
+          "link": "https://bloodyelbow.com/2026/12/27/ufc-fans-unhappy-as-curtis-blaydes-next-fight-is-announced-against-unranked-heavyweight/",
+          "date": "2026-12-27T16:30:00.000Z",
+          "image": "https://cdn1.bloodyelbow.com/uploads/1/2026/04/GettyImages-2270927752-scaled.jpg"
+        },
+        {
+          "title": "Alex Pereira vs Francis Ngannou: ‘Poatan’ needs one KO in 2027 to match the UFC’s scariest puncher",
+          "link": "https://bloodyelbow.com/2026/12/27/alex-pereira-vs-francis-ngannou-poatan-needs-one-ko-in-2027-to-match-the-ufcs-scariest-puncher/",
+          "date": "2026-12-27T15:00:00.000Z",
+          "image": "https://cdn1.bloodyelbow.com/uploads/1/2026/12/GettyImages-2309601918-1-scaled.jpg"
+        },
         {
           "title": "Conor McGregor reacts to being the most drug-tested UFC fighter in 2026",
           "link": "https://bloodyelbow.com/2026/12/27/conor-mcgregor-reacts-to-being-the-most-drug-tested-ufc-fighter-in-2026/",
@@ -23,24 +41,6 @@
           "link": "https://bloodyelbow.com/2026/12/27/henry-cejudo-says-raf-could-rival-ufc-after-makhachev-joins-chimaev-and-tsarukyan-in-the-promotion/",
           "date": "2026-12-27T06:00:00.000Z",
           "image": "https://cdn1.bloodyelbow.com/uploads/1/2026/11/Henry-Cejudo-RAF-Wrestling.png"
-        },
-        {
-          "title": "Kayla Harrison told ‘it’ll be easy to go away’ if she wins another title before retiring by teammate",
-          "link": "https://bloodyelbow.com/2026/12/26/kayla-harrison-told-itll-be-easy-to-go-away-if-she-wins-another-title-before-retiring-by-teammate/",
-          "date": "2026-12-27T04:30:00.000Z",
-          "image": "https://cdn1.bloodyelbow.com/uploads/1/2025/11/kayla-harrison-1764256397265-1.jpg"
-        },
-        {
-          "title": "Jon Jones’ commitment to coaching called out as ex-UFC fighter Luke Barnatt says he set a bad example",
-          "link": "https://bloodyelbow.com/2026/12/26/jon-jones-commitment-to-coaching-called-out-as-ex-ufc-fighter-luke-barnatt-says-he-set-a-bad-example/",
-          "date": "2026-12-27T03:00:00.000Z",
-          "image": "https://cdn1.bloodyelbow.com/uploads/1/2026/12/jon-jones-1798301614787.jpg"
-        },
-        {
-          "title": "Dmitry Bivol praises Jake Paul’s recent performance despite losing by KO",
-          "link": "https://bloodyelbow.com/2026/12/26/dmitry-bivol-praises-jake-pauls-recent-performance-despite-losing-by-ko/",
-          "date": "2026-12-27T01:30:00.000Z",
-          "image": "https://cdn1.bloodyelbow.com/uploads/1/2026/12/GettyImages-2310718130-1-scaled.jpg"
         }
       ]
     },
@@ -49,6 +49,24 @@
       "name": "MMA Fighting",
       "site": "https://www.mmafighting.com/",
       "items": [
+        {
+          "title": "BKFC president David Feldman reveals Floyd Mayweather said he’d ‘love to fight’ Conor McGregor in bare-knuckle",
+          "link": "https://www.mmafighting.com/bkfc/526002/bkfc-president-david-feldman-reveals-floyd-mayweather-said-hed-love-to-fight-conor-mcgregor-in-bare-knuckle",
+          "date": "2026-12-27T18:00:00.000Z",
+          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/chorus/uploads/chorus_asset/file/9111463/023_Floyd_Mayweather_and_Conor_McGregor.jpg?quality=90&strip=all&crop=0,0,100,100"
+        },
+        {
+          "title": "Jason Jackson reacts to Ian Machado Garry’s public shoutout, hopes UFC comes calling: ‘I’m ready right now’",
+          "link": "https://www.mmafighting.com/ufc/527672/jason-jackson-reacts-to-ian-machado-garrys-public-shoutout-hopes-ufc-comes-calling-im-ready-right-now",
+          "date": "2026-12-27T16:00:00.000Z",
+          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/05/gettyimages-2276620677.jpg?quality=90&strip=all&crop=0,0,100,100"
+        },
+        {
+          "title": "MMA Fighting’s 2026 Breakthrough of the Year: Josh Hokit",
+          "link": "https://www.mmafighting.com/ufc/527942/mma-fightings-2026-breakthrough-of-the-year-josh-hokit",
+          "date": "2026-12-27T14:00:00.000Z",
+          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/11/gettyimages-2305176597.jpg?quality=90&strip=all&crop=0,0,100,100"
+        },
         {
           "title": "Michael Morales admits he doesn’t have long left at 170 pounds: ‘I don’t know how I make welterweight’",
           "link": "https://www.mmafighting.com/ufc/528367/michael-morales-admits-he-doesnt-have-long-left-at-170-pounds-i-dont-know-how-i-make-welterweight",
@@ -66,24 +84,6 @@
           "link": "https://www.mmafighting.com/videos/528360/video-undefeated-prospect-scores-3-second-knockout-on-boxing-day",
           "date": "2026-12-26T18:00:00.000Z",
           "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/Screenshot-2026-12-26-at-11.23.37-AM.png?quality=90&strip=all&crop=0,0,100,100"
-        },
-        {
-          "title": "‘This would never happen in any other sport’: Demetrious Johnson rips Jake Paul’s faceoff with KSI after brutal knockout loss",
-          "link": "https://www.mmafighting.com/boxing/528355/this-would-never-happen-in-any-other-sport-demetrious-johnson-rips-jake-pauls-faceoff-with-ksi-after-brutal-knockout-loss",
-          "date": "2026-12-26T16:00:00.000Z",
-          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/gettyimages-2311669123.jpg?quality=90&strip=all&crop=0,0,100,100"
-        },
-        {
-          "title": "MMA Fighting’s 2026 Submission of the Year: Paddy Pimblett vs. Benoit Saint Denis",
-          "link": "https://www.mmafighting.com/ufc/527745/mma-fightings-2026-submission-of-the-year-paddy-pimblett-vs-benoit-saint-denis",
-          "date": "2026-12-26T14:00:00.000Z",
-          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/gettyimages-2285709464.jpg?quality=90&strip=all&crop=0,0,100,100"
-        },
-        {
-          "title": "Georges St-Pierre, MMA community celebrate holiday season",
-          "link": "https://www.mmafighting.com/ufc/528227/georges-st-pierre-mma-community-celebrate-holiday-season",
-          "date": "2026-12-25T23:00:00.000Z",
-          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/HaWdGaxWwAAtNGj.jpeg?quality=90&strip=all&crop=0,0,100,100"
         }
       ]
     },
