@@ -1,11 +1,29 @@
 {
-  "generatedAt": "2026-12-26T20:36:44.253Z",
+  "generatedAt": "2026-12-27T00:17:05.112Z",
   "sources": [
     {
       "id": "bloodyelbow",
       "name": "Bloody Elbow",
       "site": "https://bloodyelbow.com/",
       "items": [
+        {
+          "title": "Ex-MMA champion ‘lost interest’ in fighting after rejected UFC release request kept him out for years",
+          "link": "https://bloodyelbow.com/2026/12/26/ex-mma-champion-lost-interest-in-fighting-after-rejected-ufc-release-request-kept-him-out-for-years/",
+          "date": "2026-12-27T00:00:00.000Z",
+          "image": "https://cdn1.bloodyelbow.com/uploads/1/2026/12/GettyImages-1370209258-scaled.jpg"
+        },
+        {
+          "title": "Josh Hokit will end 2027 as champion without having to avenge Ciryl Gane defeat says ex-UFC titleholder",
+          "link": "https://bloodyelbow.com/2026/12/26/josh-hokit-will-end-2027-as-champion-without-having-to-avenge-ciryl-gane-defeat-says-ex-ufc-titleholder/",
+          "date": "2026-12-26T22:30:00.000Z",
+          "image": "https://cdn1.bloodyelbow.com/uploads/1/2026/05/GettyImages-2270632235-scaled.jpg"
+        },
+        {
+          "title": "Michael ‘Venom’ Page says he’s getting paid more than he was in the UFC 3 months after his release",
+          "link": "https://bloodyelbow.com/2026/12/26/michael-venom-page-says-hes-getting-paid-more-than-he-was-in-the-ufc-3-months-after-his-release/",
+          "date": "2026-12-26T21:00:00.000Z",
+          "image": "https://cdn1.bloodyelbow.com/uploads/1/2026/09/GettyImages-2293709734-scaled.jpg"
+        },
         {
           "title": "Conor McGregor’s coach shows respect to Jake Paul’s positive impact on boxing after he was KO’d cold",
           "link": "https://bloodyelbow.com/2026/12/26/conor-mcgregors-coach-shows-respect-to-jake-pauls-positive-impact-on-boxing-after-he-was-kod-cold/",
@@ -23,24 +41,6 @@
           "link": "https://bloodyelbow.com/2026/12/26/michael-morales-reveals-middleweight-plan-just-weeks-out-from-170lb-title-fight-at-ufc-336/",
           "date": "2026-12-26T18:00:00.000Z",
           "image": "https://cdn1.bloodyelbow.com/uploads/1/2026/10/GettyImages-2246903461-scaled.jpg"
-        },
-        {
-          "title": "Jamahal Hill tipped for UFC heavyweight success after what happened when he sparred Francis Ngannou",
-          "link": "https://bloodyelbow.com/2026/12/26/jamahal-hill-tipped-for-ufc-heavyweight-success-after-what-happened-when-he-sparred-francis-ngannou/",
-          "date": "2026-12-26T16:30:00.000Z",
-          "image": "https://cdn1.bloodyelbow.com/uploads/1/2025/12/GettyImages-2148334177-scaled.jpg"
-        },
-        {
-          "title": "Cedric Doumbe knocked Jake Paul out despite bad injury that Paul knew about",
-          "link": "https://bloodyelbow.com/2026/12/26/cedric-doumbe-knocked-jake-paul-out-despite-bad-injury-that-paul-knew-about/",
-          "date": "2026-12-26T15:00:00.000Z",
-          "image": "https://cdn1.bloodyelbow.com/uploads/1/2026/12/GettyImages-2311574534-scaled.jpg"
-        },
-        {
-          "title": "First UFC card of 2027 loses a fight as TUF veteran reveals bad grappling injury",
-          "link": "https://bloodyelbow.com/2026/12/26/first-ufc-card-of-2027-loses-a-fight-as-tuf-veteran-reveals-bad-grappling-injury/",
-          "date": "2026-12-26T13:30:00.000Z",
-          "image": "https://cdn1.bloodyelbow.com/uploads/1/2025/09/GettyImages-1465156251-scaled.jpg"
         }
       ]
     },
@@ -49,6 +49,12 @@
       "name": "MMA Fighting",
       "site": "https://www.mmafighting.com/",
       "items": [
+        {
+          "title": "Michael Morales admits he doesn’t have long left at 170 pounds: ‘I don’t know how I make welterweight’",
+          "link": "https://www.mmafighting.com/ufc/528367/michael-morales-admits-he-doesnt-have-long-left-at-170-pounds-i-dont-know-how-i-make-welterweight",
+          "date": "2026-12-26T22:00:00.000Z",
+          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/gettyimages-2246913376.jpg?quality=90&strip=all&crop=0,0,100,100"
+        },
         {
           "title": "Anything but fighting: Chase Hooper loves building Guns, reading ‘Blood Meridian’",
           "link": "https://www.mmafighting.com/ufc/527557/anything-but-fighting-chase-hooper-loves-building-guns-reading-blood-meridian",
@@ -78,12 +84,6 @@
           "link": "https://www.mmafighting.com/ufc/528227/georges-st-pierre-mma-community-celebrate-holiday-season",
           "date": "2026-12-25T23:00:00.000Z",
           "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/HaWdGaxWwAAtNGj.jpeg?quality=90&strip=all&crop=0,0,100,100"
-        },
-        {
-          "title": "KSI claims Jake Paul fight already signed, calls knockout loss a reality check: ‘You are not going to be a world champion’",
-          "link": "https://www.mmafighting.com/boxing/528231/ksi-claims-jake-paul-fight-already-signed-calls-knockout-loss-a-reality-check-you-are-not-going-to-be-a-world-champion",
-          "date": "2026-12-25T21:00:00.000Z",
-          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/20261225_024322_Jake-Paul-vs-Cedric-Doumbe_42.jpg?quality=90&strip=all&crop=0,0,100,100"
         }
       ]
     },
