@@ -1,11 +1,23 @@
 {
-  "generatedAt": "2026-12-28T21:17:51.574Z",
+  "generatedAt": "2026-12-29T03:50:20.543Z",
   "sources": [
     {
       "id": "bloodyelbow",
       "name": "Bloody Elbow",
       "site": "https://bloodyelbow.com/",
       "items": [
+        {
+          "title": "Alex Pereira leads list of 7 fighters on the verge of making UFC history in 2027",
+          "link": "https://bloodyelbow.com/2026/12/28/alex-pereira-leads-list-of-7-fighters-on-the-verge-of-making-ufc-history-in-2027/",
+          "date": "2026-12-29T00:00:00.000Z",
+          "image": "https://cdn1.bloodyelbow.com/uploads/1/2026/06/GettyImages-2275223440-scaled.jpg"
+        },
+        {
+          "title": "Rashad Evans won UFC title and fought Jon Jones and Rampage Jackson – but one ex-teammate hit him the hardest",
+          "link": "https://bloodyelbow.com/2026/12/28/rashad-evans-won-ufc-title-and-fought-jon-jones-and-rampage-jackson-but-one-ex-teammate-hit-him-the-hardest/",
+          "date": "2026-12-28T22:00:00.000Z",
+          "image": "https://cdn1.bloodyelbow.com/uploads/1/2025/01/GettyImages-143239713-scaled.jpg"
+        },
         {
           "title": "Shara Magomedov drops ex-UFC featherweight Giga Chikadze during press conference brawl",
           "link": "https://bloodyelbow.com/2026/12/28/shara-magomedov-drops-ex-ufc-featherweight-giga-chikadze-during-press-conference-brawl/",
@@ -29,18 +41,6 @@
           "link": "https://bloodyelbow.com/2026/12/28/floyd-mayweathers-desire-to-rematch-conor-mcgregor-in-a-different-sport-revealed/",
           "date": "2026-12-28T15:30:00.000Z",
           "image": "https://cdn1.bloodyelbow.com/uploads/1/2026/12/GettyImages-839697282-scaled.jpg"
-        },
-        {
-          "title": "Lyoto Machida celebrates ‘greatest gift’ after Christmas Day comeback ends in defeat",
-          "link": "https://bloodyelbow.com/2026/12/28/lyoto-machida-celebrates-greatest-gift-after-christmas-day-comeback-ends-in-defeat/",
-          "date": "2026-12-28T14:00:00.000Z",
-          "image": "https://cdn1.bloodyelbow.com/uploads/1/2026/12/GettyImages-2296195922-scaled.jpg"
-        },
-        {
-          "title": "Jon Jones vs. Francis Ngannou targeted for Christmas Eve 2027",
-          "link": "https://bloodyelbow.com/2026/12/28/jon-jones-vs-francis-ngannou-targeted-for-christmas-eve-2027/",
-          "date": "2026-12-28T11:06:59.000Z",
-          "image": "https://cdn1.bloodyelbow.com/uploads/1/2025/06/GettyImages-1499148964-scaled.jpg"
         }
       ]
     },
@@ -49,6 +49,18 @@
       "name": "MMA Fighting",
       "site": "https://www.mmafighting.com/",
       "items": [
+        {
+          "title": "On To the Next One: 2026 predictions recap",
+          "link": "https://www.mmafighting.com/ufc/527855/on-to-the-next-one-2026-predictions-recap",
+          "date": "2026-12-29T00:00:00.000Z",
+          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/07/gettyimages-2285711263.jpg?quality=90&strip=all&crop=0,0,100,100"
+        },
+        {
+          "title": "‘Really raw and savagery’: Oktagon’s Stand & Bang offers alternative for knockout thirsty MMA audience",
+          "link": "https://www.mmafighting.com/latest-news/528432/really-raw-and-savagery-oktagons-stand-bang-offers-alternative-for-knockout-thirsty-mma-audience",
+          "date": "2026-12-28T22:00:00.000Z",
+          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/unnamed.jpg?quality=90&strip=all&crop=0,0,100,100"
+        },
         {
           "title": "Rafael Fiziev vs. Esteban Ribovics set for UFC Vegas 126 main event",
           "link": "https://www.mmafighting.com/ufc/528481/rafael-fiziev-vs-esteban-ribovics-set-for-ufc-vegas-126-main-event",
@@ -72,18 +84,6 @@
           "link": "https://www.mmafighting.com/boxing/528450/jake-paul-undecided-on-fighting-future-after-2nd-straight-brutal-knockout-loss",
           "date": "2026-12-28T18:00:00.000Z",
           "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/gettyimages-2310718053.jpg?quality=90&strip=all&crop=0,0,100,100"
-        },
-        {
-          "title": "Video: Khabib Nurmagomedov, Islam Makhachev and Dana White featured in A.I. Home Alone parody",
-          "link": "https://www.mmafighting.com/ufc/528439/video-khabib-nurmagomedov-islam-makhachev-and-dana-white-featured-in-a-i-home-alone-parody",
-          "date": "2026-12-28T16:00:00.000Z",
-          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/Screenshot-2026-12-28-at-9.35.45-AM.png?quality=90&strip=all&crop=0,0,100,100"
-        },
-        {
-          "title": "Conor McGregor reveals expected timeline for UFC return",
-          "link": "https://www.mmafighting.com/ufc/528423/conor-mcgregor-reveals-expected-timeline-for-ufc-return",
-          "date": "2026-12-28T15:00:00.000Z",
-          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/07/gettyimages-2285714467.jpg?quality=90&strip=all&crop=0,0,100,100"
         }
       ]
     },
@@ -93,40 +93,40 @@
       "site": "https://www.sherdog.com/",
       "items": [
         {
-          "title": "Paddy Pimblett ranks Islam Makhachev above Khabib Nurmagomedov",
-          "link": "https://www.sherdog.com/news/news/Paddy-Pimblett-ranks-Islam-Makhachev-above-Khabib-Nurmagomedov-204135",
-          "date": "2026-12-28T20:15:16.000Z",
-          "image": "https://www1-cdn.sherdog.com/_images/headers/20261228081517_Untitled7.JPG"
+          "title": "Jon Jones tempted by UFC return with Ciryl Gane as heavyweight champion",
+          "link": "https://www.sherdog.com/news/news/Jon-Jones-tempted-by-UFC-return-with-Ciryl-Gane-as-heavyweight-champion-204144",
+          "date": "2026-12-29T02:47:53.000Z",
+          "image": "https://www1-cdn.sherdog.com/_images/headers/20261229024753_jones_gane.JPG"
         },
         {
-          "title": "Paulo Costa welcomes Navajo Stirling fight after Instagram callout",
-          "link": "https://www.sherdog.com/news/news/Paulo-Costa-welcomes-Navajo-Stirling-fight-after-Instagram-callout-204134",
-          "date": "2026-12-28T20:02:22.000Z",
-          "image": "https://www1-cdn.sherdog.com/_images/headers/20261228080222_7.JPEG"
+          "title": "Khamzat Chimaev ranks Khabib & Fedor above Islam Makhachev in MMA tier list",
+          "link": "https://www.sherdog.com/news/news/Khamzat-Chimaev-ranks-Khabib-Fedor-above-Islam-Makhachev-in-MMA-tier-list-204143",
+          "date": "2026-12-29T02:39:15.000Z",
+          "image": "https://www1-cdn.sherdog.com/_images/headers/20261229023915_khamzat.JPG"
         },
         {
-          "title": "Gilbert Urbina withdraws from Robert Valentin bout at UFC Dallas",
-          "link": "https://www.sherdog.com/news/news/Gilbert-Urbina-withdraws-from-Robert-Valentin-bout-at-UFC-Dallas-204133",
-          "date": "2026-12-28T19:49:40.000Z",
-          "image": "https://www1-cdn.sherdog.com/_images/headers/20261228074940_Untitled6.JPG"
+          "title": "Jon Jones opens as betting favorite over Francis Ngannou in potential fight",
+          "link": "https://www.sherdog.com/news/news/Jon-Jones-opens-as-betting-favorite-over-Francis-Ngannou-in-potential-fight-204142",
+          "date": "2026-12-29T02:31:39.000Z",
+          "image": "https://www1-cdn.sherdog.com/_images/headers/20261229023139_jones_ngannou_odds.JPG"
         },
         {
-          "title": "Super Rizin 6 loses Luiz Gustavo vs. Mikuru Asakura to knee injury",
-          "link": "https://www.sherdog.com/news/news/Super-Rizin-6-loses-Luiz-Gustavo-vs-Mikuru-Asakura-to-knee-injury-204132",
-          "date": "2026-12-28T19:38:26.000Z",
-          "image": "https://www1-cdn.sherdog.com/_images/headers/20261228073826_Untitled5.JPG"
+          "title": "Rafael Fiziev vs. Esteban Ribovics to headline UFC Vegas 126 on Feb. 27",
+          "link": "https://www.sherdog.com/news/news/Rafael-Fiziev-vs-Esteban-Ribovics-to-headline-UFC-Vegas-126-on-Feb-27-204141",
+          "date": "2026-12-29T02:19:21.000Z",
+          "image": "https://www1-cdn.sherdog.com/_images/headers/20261229021922_fiziev.JPG"
         },
         {
-          "title": "ALF League founder gifts Saba Lazishvili a Mercedes-AMG GT in Tbilisi",
-          "link": "https://www.sherdog.com/news/news/ALF-League-founder-gifts-Saba-Lazishvili-a-MercedesAMG-GT-in-Tbilisi-204131",
-          "date": "2026-12-28T19:23:43.000Z",
-          "image": "https://www1-cdn.sherdog.com/_images/headers/20261228072343_Untitled4.JPG"
+          "title": "MVP CEO pitches Francis Ngannou vs. Jon Jones for Christmas Eve 2027",
+          "link": "https://www.sherdog.com/news/news/MVP-CEO-pitches-Francis-Ngannou-vs-Jon-Jones-for-Christmas-Eve-2027-204140",
+          "date": "2026-12-29T02:07:39.000Z",
+          "image": "https://www1-cdn.sherdog.com/_images/headers/20261229020739_mvp.JPG"
         },
         {
-          "title": "Conor McGregor eyes 2027 UFC return as he awaits scan on injured knee",
-          "link": "https://www.sherdog.com/news/news/Conor-McGregor-eyes-2027-UFC-return-as-he-awaits-scan-on-injured-knee-204130",
-          "date": "2026-12-28T19:10:43.000Z",
-          "image": "https://www1-cdn.sherdog.com/_images/headers/20261228071043_conor.JPG"
+          "title": "Khabib Nurmagomedov credits strict gym rules for his coaching success",
+          "link": "https://www.sherdog.com/news/news/Khabib-Nurmagomedov-credits-strict-gym-rules-for-his-coaching-success-204139",
+          "date": "2026-12-29T01:58:11.000Z",
+          "image": "https://www1-cdn.sherdog.com/_images/headers/20261229015811_khabib.JPG"
         }
       ]
     }
