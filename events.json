@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T20:07:21.390Z",
+  "updated": "2026-12-29T19:28:58.511Z",
   "source": "https://www.ufc.com/events",
   "events": [
     {
@@ -64,7 +64,7 @@
     },
     {
       "name": "UFC Fight Night",
-      "main": "",
+      "main": "Fiziev vs Ribovics",
       "start": "2027-02-28T01:00:00.000Z",
       "prelims": "2027-02-27T22:00:00.000Z",
       "venue": "Meta APEX",
