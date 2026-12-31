@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T21:45:25.026Z",
+  "generatedAt": "2026-12-31T02:05:11.158Z",
   "sources": [
     {
       "id": "bloodyelbow",
@@ -42,13 +42,20 @@
           "date": "2026-12-30T15:00:00.000Z",
           "image": "https://cdn1.bloodyelbow.com/uploads/1/2026/02/GettyImages-130774326-scaled.jpg"
         }
-      ]
+      ],
+      "stale": true
     },
     {
       "id": "mmafighting",
       "name": "MMA Fighting",
       "site": "https://www.mmafighting.com/",
       "items": [
+        {
+          "title": "Joe Rogan told Dana White ‘f*ck boxing’ and suggested getting into kickboxing instead",
+          "link": "https://www.mmafighting.com/ufc/528815/joe-rogan-told-dana-white-fck-boxing-and-suggested-getting-into-kickboxing-instead",
+          "date": "2026-12-30T22:00:00.000Z",
+          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/gettyimages-2281469289.jpg?quality=90&strip=all&crop=0,0,100,100"
+        },
         {
           "title": "Video: Shara Bullet chokes Gegard Mousasi unconscious in Hype Armenia main event",
           "link": "https://www.mmafighting.com/ufc/528802/video-shara-bullet-chokes-gegard-mousasi-unconscious-in-hype-armenia-main-event",
@@ -78,12 +85,6 @@
           "link": "https://www.mmafighting.com/raf-wrestling/528743/islam-makhachev-debut-headlines-raf-17-opponent-revealed",
           "date": "2026-12-30T18:00:41.000Z",
           "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/gettyimages-2290663483.jpg?quality=90&strip=all&crop=0,0,100,100"
-        },
-        {
-          "title": "Arman Tsarukyan withdraws from RAF 17 citing ‘upcoming UFC commitments’",
-          "link": "https://www.mmafighting.com/ufc/528759/arman-tsarukyan-withdraws-from-raf-17-citing-upcoming-ufc-commitments",
-          "date": "2026-12-30T17:35:16.000Z",
-          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/09/gettyimages-2296158243.jpg?quality=90&strip=all&crop=0,0,100,100"
         }
       ]
     },
