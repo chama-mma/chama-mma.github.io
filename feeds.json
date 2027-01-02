@@ -1,11 +1,17 @@
 {
-  "generatedAt": "2027-01-01T20:12:56.385Z",
+  "generatedAt": "2027-01-02T01:24:40.363Z",
   "sources": [
     {
       "id": "bloodyelbow",
       "name": "Bloody Elbow",
       "site": "https://bloodyelbow.com/",
       "items": [
+        {
+          "title": "Max Holloway sets his sights on Diego Lopes and breaking BMF title record",
+          "link": "https://bloodyelbow.com/2027/01/01/max-holloway-sets-his-sights-on-diego-lopes-and-breaking-bmf-title-record/",
+          "date": "2027-01-01T22:00:00.000Z",
+          "image": "https://cdn1.bloodyelbow.com/uploads/1/2025/07/GettyImages-2225679158-scaled.jpg"
+        },
         {
           "title": "Gegard Mousasi provides health update after being choked unconscious by Shara Magomedov",
           "link": "https://bloodyelbow.com/2027/01/01/gegard-mousasi-provides-health-update-after-being-choked-unconscious-by-shara-magomedov/",
@@ -35,12 +41,6 @@
           "link": "https://bloodyelbow.com/2027/01/01/a-j-mckee-calls-out-aljamain-sterling-after-learning-of-mvp-release-live-on-stream/",
           "date": "2027-01-01T14:00:00.000Z",
           "image": "https://cdn1.bloodyelbow.com/uploads/1/2025/07/GettyImages-2036556440-scaled-e1752955430163.jpg"
-        },
-        {
-          "title": "Floyd Mayweather’s comeback opponent weighs in over 26lb heavier than boxing legend",
-          "link": "https://bloodyelbow.com/2027/01/01/floyd-mayweathers-comeback-opponent-weighs-in-over-26lb-heavier-than-boxing-legend/",
-          "date": "2027-01-01T13:18:18.000Z",
-          "image": "https://cdn1.bloodyelbow.com/uploads/1/2027/01/GettyImages-2311418692-scaled.jpg"
         }
       ]
     },
@@ -49,6 +49,24 @@
       "name": "MMA Fighting",
       "site": "https://www.mmafighting.com/",
       "items": [
+        {
+          "title": "MMA pros celebrate New Year’s, 2026 highlights",
+          "link": "https://www.mmafighting.com/ufc/529001/mma-pros-celebrate-new-years-2026-highlights",
+          "date": "2027-01-02T00:00:00.000Z",
+          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2027/01/ulbergnewyear.jpg?quality=90&strip=all&crop=0,0,100,100"
+        },
+        {
+          "title": "Justin Gaethje doesn’t think winning UFC title in 2020 ‘would have been a good thing’",
+          "link": "https://www.mmafighting.com/ufc/528740/justin-gaethje-doesnt-think-winning-ufc-title-in-2020-would-have-been-a-good-thing",
+          "date": "2027-01-01T22:00:00.000Z",
+          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/gettyimages-1282037059.jpg?quality=90&strip=all&crop=0,0,100,100"
+        },
+        {
+          "title": "Arman Tsarukyan says Usman Nurmagomedov is ‘still a long way’ from fighting him; Nurmagomedov responds",
+          "link": "https://www.mmafighting.com/ufc/528623/arman-tsarukyan-says-usman-nurmagomedov-is-still-a-long-way-from-fighting-him-nurmagomedov-responds",
+          "date": "2027-01-01T20:00:00.000Z",
+          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/09/gettyimages-2296158280.jpg?quality=90&strip=all&crop=0,0,100,100"
+        },
         {
           "title": "Video: Conor McGregor quotes famous ‘Jerry Maguire’ line in unhinged New Year’s Eve speech",
           "link": "https://www.mmafighting.com/ufc/529011/video-conor-mcgregor-quotes-famous-jerry-maguire-line-in-unhinged-new-years-eve-speech",
@@ -66,24 +84,6 @@
           "link": "https://www.mmafighting.com/ufc/527424/anything-but-fighting-malcolm-wellmaker-loves-batman-the-animated-series-dcau-anime",
           "date": "2027-01-01T18:00:00.000Z",
           "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/ABF-MALCOLM-wellmaker-part-ii.jpg?quality=90&strip=all&crop=0,0,100,100"
-        },
-        {
-          "title": "MVP MMA executive Nakisa Bidarian releases statement after mass fighter releases",
-          "link": "https://www.mmafighting.com/mvp-mma/528995/mvp-mma-executive-nakisa-bidarian-releases-statement-after-mass-fighter-releases",
-          "date": "2027-01-01T17:16:26.000Z",
-          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2027/01/gettyimages-2293975927.jpg?quality=90&strip=all&crop=0,0,100,100"
-        },
-        {
-          "title": "Max Holloway targets Diego Lopes and BMF title in early 2027",
-          "link": "https://www.mmafighting.com/ufc/529025/max-holloway-targets-diego-lopes-and-bmf-title-in-early-2027",
-          "date": "2027-01-01T17:00:00.000Z",
-          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2027/01/gettyimages-2285941903.jpg?quality=90&strip=all&crop=0,0,100,100"
-        },
-        {
-          "title": "‘I’d be crucified’: Aljamain Sterling reacts to UFC champ Islam Makhachev’s RAF debut set for week before interim title fight",
-          "link": "https://www.mmafighting.com/raf-wrestling/528888/id-be-crucified-aljamain-sterling-reacts-to-ufc-champ-islam-makhachevs-raf-debut-set-for-week-before-interim-title-fight",
-          "date": "2027-01-01T16:00:00.000Z",
-          "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/10/gettyimages-2290665730.jpg?quality=90&strip=all&crop=0,0,100,100"
         }
       ]
     },
